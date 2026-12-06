@@ -1,0 +1,4440 @@
+{
+  "generated_at_utc": "2026-12-06T06:27:03.697183+00:00",
+  "environment": {
+    "timestamp_utc": "2026-12-06T06:27:03.697850+00:00",
+    "platform": "Windows-11-10.0.26320-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "python_version": "3.13.14",
+    "sqlite_version": "3.50.4",
+    "cpu_physical_cores": 4,
+    "cpu_logical_cores": 8,
+    "ram_total_gb": 7.75,
+    "ram_available_at_start_gb": 0.75,
+    "single_machine_disclaimer": "Measured locally on a single machine with SQLite WAL and single uvicorn worker; results do not represent multi-node production capacity."
+  },
+  "config": {
+    "suite_version": "1.1.0",
+    "notes": "Comprehensive reproducible single-machine performance, load, stress, spike, and component benchmark configuration for VoxGuard.",
+    "server": {
+      "host": "127.0.0.1",
+      "workers": 1,
+      "rate_limit_per_minute": 60000,
+      "seed_demo_data": true,
+      "startup_timeout_s": 90
+    },
+    "load_test": {
+      "concurrency_levels": [
+        1,
+        5,
+        10,
+        25,
+        50
+      ],
+      "duration_s_per_stage": 5,
+      "request_timeout_s": 10.0,
+      "max_unique_audio_uploads_per_stage": 0
+    },
+    "stress_test": {
+      "concurrency_levels": [
+        10,
+        25,
+        50,
+        75,
+        100,
+        125,
+        150
+      ],
+      "duration_s_per_stage": 4,
+      "recovery_concurrency": 2,
+      "recovery_duration_s": 4,
+      "request_timeout_s": 10.0,
+      "stop_thresholds": {
+        "max_error_rate_pct": 10.0,
+        "max_p95_ms": 5000.0,
+        "min_available_ram_mb": 200.0
+      }
+    },
+    "spike_test": {
+      "baseline_concurrency": 2,
+      "baseline_duration_s": 4,
+      "spike_concurrency": 25,
+      "spike_duration_s": 4,
+      "high_spike_concurrency": 50,
+      "high_spike_duration_s": 4,
+      "recovery_concurrency": 2,
+      "recovery_duration_s": 5,
+      "request_timeout_s": 10.0,
+      "max_unique_audio_uploads": 0
+    },
+    "component_benchmarks": {
+      "engine_warmup": 10,
+      "engine_iterations": 200,
+      "db_iterations": 100,
+      "pipeline_iterations": 50,
+      "audio_warmup_runs": 1,
+      "audio_measured_runs": 3
+    }
+  },
+  "load_test": {
+    "stages": [
+      {
+        "requests_total": 193,
+        "requests_ok": 193,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 5.006,
+        "throughput_rps": 38.55,
+        "successful_rps": 38.55,
+        "latency_ms": {
+          "min": 8.848,
+          "avg": 22.166,
+          "median": 21.017,
+          "p90": 28.926,
+          "p95": 31.669,
+          "p99": 50.585,
+          "max": 113.615
+        },
+        "concurrency": 1,
+        "status_distribution": {
+          "200": 193
+        },
+        "errors": {},
+        "resources": {
+          "samples": 19,
+          "process_cpu_percent_avg": 29.93,
+          "process_cpu_percent_peak": 60.4,
+          "process_memory_mb_avg": 196.01,
+          "process_memory_mb_peak": 196.32,
+          "system_cpu_percent_avg": 31.3,
+          "system_cpu_percent_peak": 70.8,
+          "system_available_ram_mb_min": 884.1,
+          "db_size_mb_end": 4.695,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 38,
+            "requests_ok": 38,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.006,
+            "throughput_rps": 7.59,
+            "successful_rps": 7.59,
+            "latency_ms": {
+              "min": 12.126,
+              "avg": 21.209,
+              "median": 21.624,
+              "p90": 26.764,
+              "p95": 28.64,
+              "p99": 31.629,
+              "max": 32.205
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 39,
+            "requests_ok": 39,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.006,
+            "throughput_rps": 7.79,
+            "successful_rps": 7.79,
+            "latency_ms": {
+              "min": 12.781,
+              "avg": 21.661,
+              "median": 22.448,
+              "p90": 28.738,
+              "p95": 29.352,
+              "p99": 37.135,
+              "max": 39.687
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 39,
+            "requests_ok": 39,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.006,
+            "throughput_rps": 7.79,
+            "successful_rps": 7.79,
+            "latency_ms": {
+              "min": 14.593,
+              "avg": 27.279,
+              "median": 22.826,
+              "p90": 31.213,
+              "p95": 44.798,
+              "p99": 112.873,
+              "max": 113.615
+            }
+          },
+          "GET /health": {
+            "requests_total": 39,
+            "requests_ok": 39,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.006,
+            "throughput_rps": 7.79,
+            "successful_rps": 7.79,
+            "latency_ms": {
+              "min": 8.848,
+              "avg": 16.438,
+              "median": 15.908,
+              "p90": 21.349,
+              "p95": 24.068,
+              "p99": 38.054,
+              "max": 44.323
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 38,
+            "requests_ok": 38,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.006,
+            "throughput_rps": 7.59,
+            "successful_rps": 7.59,
+            "latency_ms": {
+              "min": 13.456,
+              "avg": 24.271,
+              "median": 24.343,
+              "p90": 31.19,
+              "p95": 31.637,
+              "p99": 40.91,
+              "max": 45.273
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "0.5-1.0",
+            "count": 6,
+            "avg_ms": 42.12,
+            "p95_ms": 96.292
+          },
+          {
+            "window_s": "1.0-1.5",
+            "count": 27,
+            "avg_ms": 19.34,
+            "p95_ms": 30.444
+          },
+          {
+            "window_s": "1.5-2.0",
+            "count": 26,
+            "avg_ms": 19.02,
+            "p95_ms": 28.358
+          },
+          {
+            "window_s": "2.0-2.5",
+            "count": 24,
+            "avg_ms": 20.96,
+            "p95_ms": 28.294
+          },
+          {
+            "window_s": "2.5-3.0",
+            "count": 26,
+            "avg_ms": 19.4,
+            "p95_ms": 28.186
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 25,
+            "avg_ms": 19.32,
+            "p95_ms": 27.537
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 18,
+            "avg_ms": 28.25,
+            "p95_ms": 44.776
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 18,
+            "avg_ms": 27.53,
+            "p95_ms": 40.525
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 22,
+            "avg_ms": 22.22,
+            "p95_ms": 29.247
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 1,
+            "avg_ms": 25.23,
+            "p95_ms": 25.234
+          }
+        ]
+      },
+      {
+        "requests_total": 212,
+        "requests_ok": 212,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 5.044,
+        "throughput_rps": 42.03,
+        "successful_rps": 42.03,
+        "latency_ms": {
+          "min": 20.306,
+          "avg": 103.881,
+          "median": 90.599,
+          "p90": 161.372,
+          "p95": 207.203,
+          "p99": 305.54,
+          "max": 564.669
+        },
+        "concurrency": 5,
+        "status_distribution": {
+          "200": 212
+        },
+        "errors": {},
+        "resources": {
+          "samples": 19,
+          "process_cpu_percent_avg": 40.56,
+          "process_cpu_percent_peak": 70.3,
+          "process_memory_mb_avg": 197.77,
+          "process_memory_mb_peak": 198.16,
+          "system_cpu_percent_avg": 26.94,
+          "system_cpu_percent_peak": 54.5,
+          "system_available_ram_mb_min": 864.7,
+          "db_size_mb_end": 4.695,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 42,
+            "requests_ok": 42,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.044,
+            "throughput_rps": 8.33,
+            "successful_rps": 8.33,
+            "latency_ms": {
+              "min": 46.47,
+              "avg": 100.794,
+              "median": 88.558,
+              "p90": 157.035,
+              "p95": 213.133,
+              "p99": 240.796,
+              "max": 257.731
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 42,
+            "requests_ok": 42,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.044,
+            "throughput_rps": 8.33,
+            "successful_rps": 8.33,
+            "latency_ms": {
+              "min": 53.855,
+              "avg": 94.729,
+              "median": 87.205,
+              "p90": 141.722,
+              "p95": 167.192,
+              "p99": 184.799,
+              "max": 189.673
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 43,
+            "requests_ok": 43,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.044,
+            "throughput_rps": 8.53,
+            "successful_rps": 8.53,
+            "latency_ms": {
+              "min": 24.721,
+              "avg": 105.057,
+              "median": 91.145,
+              "p90": 139.807,
+              "p95": 180.465,
+              "p99": 428.328,
+              "max": 547.983
+            }
+          },
+          "GET /health": {
+            "requests_total": 43,
+            "requests_ok": 43,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.044,
+            "throughput_rps": 8.53,
+            "successful_rps": 8.53,
+            "latency_ms": {
+              "min": 20.306,
+              "avg": 85.062,
+              "median": 76.085,
+              "p90": 114.462,
+              "p95": 128.0,
+              "p99": 205.254,
+              "max": 205.281
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 42,
+            "requests_ok": 42,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.044,
+            "throughput_rps": 8.33,
+            "successful_rps": 8.33,
+            "latency_ms": {
+              "min": 59.8,
+              "avg": 134.186,
+              "median": 105.257,
+              "p90": 227.723,
+              "p95": 297.816,
+              "p99": 458.727,
+              "max": 564.669
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "0.5-1.0",
+            "count": 18,
+            "avg_ms": 87.18,
+            "p95_ms": 160.856
+          },
+          {
+            "window_s": "1.0-1.5",
+            "count": 20,
+            "avg_ms": 102.98,
+            "p95_ms": 128.918
+          },
+          {
+            "window_s": "1.5-2.0",
+            "count": 29,
+            "avg_ms": 106.72,
+            "p95_ms": 164.96
+          },
+          {
+            "window_s": "2.0-2.5",
+            "count": 26,
+            "avg_ms": 88.29,
+            "p95_ms": 139.74
+          },
+          {
+            "window_s": "2.5-3.0",
+            "count": 24,
+            "avg_ms": 112.42,
+            "p95_ms": 256.68
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 18,
+            "avg_ms": 137.8,
+            "p95_ms": 236.027
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 26,
+            "avg_ms": 95.39,
+            "p95_ms": 179.994
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 20,
+            "avg_ms": 125.77,
+            "p95_ms": 312.026
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 26,
+            "avg_ms": 88.08,
+            "p95_ms": 126.959
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 5,
+            "avg_ms": 107.85,
+            "p95_ms": 225.528
+          }
+        ]
+      },
+      {
+        "requests_total": 154,
+        "requests_ok": 154,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 5.187,
+        "throughput_rps": 29.69,
+        "successful_rps": 29.69,
+        "latency_ms": {
+          "min": 32.605,
+          "avg": 297.583,
+          "median": 173.407,
+          "p90": 698.087,
+          "p95": 1050.354,
+          "p99": 1345.509,
+          "max": 1968.269
+        },
+        "concurrency": 10,
+        "status_distribution": {
+          "200": 154
+        },
+        "errors": {},
+        "resources": {
+          "samples": 20,
+          "process_cpu_percent_avg": 24.1,
+          "process_cpu_percent_peak": 52.7,
+          "process_memory_mb_avg": 200.3,
+          "process_memory_mb_peak": 200.8,
+          "system_cpu_percent_avg": 26.3,
+          "system_cpu_percent_peak": 56.2,
+          "system_available_ram_mb_min": 867.0,
+          "db_size_mb_end": 4.695,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 31,
+            "requests_ok": 31,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.187,
+            "throughput_rps": 5.98,
+            "successful_rps": 5.98,
+            "latency_ms": {
+              "min": 96.926,
+              "avg": 286.783,
+              "median": 164.166,
+              "p90": 541.497,
+              "p95": 1009.071,
+              "p99": 1202.645,
+              "max": 1251.177
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 31,
+            "requests_ok": 31,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.187,
+            "throughput_rps": 5.98,
+            "successful_rps": 5.98,
+            "latency_ms": {
+              "min": 95.323,
+              "avg": 317.452,
+              "median": 179.058,
+              "p90": 698.834,
+              "p95": 1005.322,
+              "p99": 1770.294,
+              "max": 1968.269
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 31,
+            "requests_ok": 31,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.187,
+            "throughput_rps": 5.98,
+            "successful_rps": 5.98,
+            "latency_ms": {
+              "min": 99.982,
+              "avg": 227.912,
+              "median": 169.588,
+              "p90": 391.363,
+              "p95": 490.472,
+              "p99": 876.605,
+              "max": 1040.221
+            }
+          },
+          "GET /health": {
+            "requests_total": 31,
+            "requests_ok": 31,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.187,
+            "throughput_rps": 5.98,
+            "successful_rps": 5.98,
+            "latency_ms": {
+              "min": 32.605,
+              "avg": 285.748,
+              "median": 158.903,
+              "p90": 696.345,
+              "p95": 753.675,
+              "p99": 1050.753,
+              "max": 1171.306
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 30,
+            "requests_ok": 30,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.187,
+            "throughput_rps": 5.78,
+            "successful_rps": 5.78,
+            "latency_ms": {
+              "min": 100.027,
+              "avg": 372.436,
+              "median": 185.871,
+              "p90": 976.244,
+              "p95": 1164.398,
+              "p99": 1345.33,
+              "max": 1387.41
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "0.5-1.0",
+            "count": 21,
+            "avg_ms": 157.93,
+            "p95_ms": 268.728
+          },
+          {
+            "window_s": "1.0-1.5",
+            "count": 13,
+            "avg_ms": 253.2,
+            "p95_ms": 448.774
+          },
+          {
+            "window_s": "1.5-2.0",
+            "count": 17,
+            "avg_ms": 216.59,
+            "p95_ms": 563.574
+          },
+          {
+            "window_s": "2.0-2.5",
+            "count": 15,
+            "avg_ms": 272.88,
+            "p95_ms": 843.344
+          },
+          {
+            "window_s": "2.5-3.0",
+            "count": 21,
+            "avg_ms": 335.97,
+            "p95_ms": 1251.177
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 16,
+            "avg_ms": 345.29,
+            "p95_ms": 1258.819
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 13,
+            "avg_ms": 286.59,
+            "p95_ms": 687.862
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 13,
+            "avg_ms": 395.32,
+            "p95_ms": 1110.027
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 15,
+            "avg_ms": 378.6,
+            "p95_ms": 1066.339
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 10,
+            "avg_ms": 432.08,
+            "p95_ms": 888.153
+          }
+        ]
+      },
+      {
+        "requests_total": 136,
+        "requests_ok": 136,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 5.797,
+        "throughput_rps": 23.46,
+        "successful_rps": 23.46,
+        "latency_ms": {
+          "min": 93.697,
+          "avg": 898.306,
+          "median": 645.987,
+          "p90": 1768.44,
+          "p95": 2577.732,
+          "p99": 3702.622,
+          "max": 3961.274
+        },
+        "concurrency": 25,
+        "status_distribution": {
+          "200": 136
+        },
+        "errors": {},
+        "resources": {
+          "samples": 22,
+          "process_cpu_percent_avg": 23.62,
+          "process_cpu_percent_peak": 142.0,
+          "process_memory_mb_avg": 205.78,
+          "process_memory_mb_peak": 207.25,
+          "system_cpu_percent_avg": 31.22,
+          "system_cpu_percent_peak": 76.1,
+          "system_available_ram_mb_min": 771.7,
+          "db_size_mb_end": 4.695,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 27,
+            "requests_ok": 27,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.797,
+            "throughput_rps": 4.66,
+            "successful_rps": 4.66,
+            "latency_ms": {
+              "min": 214.758,
+              "avg": 1111.024,
+              "median": 784.493,
+              "p90": 2291.563,
+              "p95": 2623.773,
+              "p99": 3631.518,
+              "max": 3961.274
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 27,
+            "requests_ok": 27,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.797,
+            "throughput_rps": 4.66,
+            "successful_rps": 4.66,
+            "latency_ms": {
+              "min": 260.143,
+              "avg": 802.213,
+              "median": 682.936,
+              "p90": 1263.129,
+              "p95": 1446.347,
+              "p99": 2386.682,
+              "max": 2691.302
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 27,
+            "requests_ok": 27,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.797,
+            "throughput_rps": 4.66,
+            "successful_rps": 4.66,
+            "latency_ms": {
+              "min": 248.466,
+              "avg": 835.017,
+              "median": 460.023,
+              "p90": 1696.477,
+              "p95": 2512.946,
+              "p99": 3372.415,
+              "max": 3664.929
+            }
+          },
+          "GET /health": {
+            "requests_total": 28,
+            "requests_ok": 28,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.797,
+            "throughput_rps": 4.83,
+            "successful_rps": 4.83,
+            "latency_ms": {
+              "min": 93.697,
+              "avg": 937.408,
+              "median": 598.128,
+              "p90": 1912.411,
+              "p95": 2834.194,
+              "p99": 3615.935,
+              "max": 3722.918
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 27,
+            "requests_ok": 27,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.797,
+            "throughput_rps": 4.66,
+            "successful_rps": 4.66,
+            "latency_ms": {
+              "min": 243.339,
+              "avg": 804.42,
+              "median": 527.685,
+              "p90": 1408.966,
+              "p95": 1430.589,
+              "p99": 2466.445,
+              "max": 2829.648
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "0.5-1.0",
+            "count": 10,
+            "avg_ms": 343.19,
+            "p95_ms": 455.966
+          },
+          {
+            "window_s": "1.0-1.5",
+            "count": 22,
+            "avg_ms": 544.82,
+            "p95_ms": 784.385
+          },
+          {
+            "window_s": "1.5-2.0",
+            "count": 11,
+            "avg_ms": 537.19,
+            "p95_ms": 736.176
+          },
+          {
+            "window_s": "2.0-2.5",
+            "count": 13,
+            "avg_ms": 903.55,
+            "p95_ms": 1388.809
+          },
+          {
+            "window_s": "2.5-3.0",
+            "count": 11,
+            "avg_ms": 701.51,
+            "p95_ms": 1228.573
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 8,
+            "avg_ms": 690.44,
+            "p95_ms": 1107.5
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 13,
+            "avg_ms": 989.18,
+            "p95_ms": 2322.6
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 13,
+            "avg_ms": 946.91,
+            "p95_ms": 2601.926
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 10,
+            "avg_ms": 1667.49,
+            "p95_ms": 3227.553
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 14,
+            "avg_ms": 1290.16,
+            "p95_ms": 3806.343
+          },
+          {
+            "window_s": "5.5-6.0",
+            "count": 11,
+            "avg_ms": 1450.01,
+            "p95_ms": 2623.126
+          }
+        ]
+      },
+      {
+        "requests_total": 158,
+        "requests_ok": 158,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 7.151,
+        "throughput_rps": 22.09,
+        "successful_rps": 22.09,
+        "latency_ms": {
+          "min": 176.031,
+          "avg": 1733.265,
+          "median": 1617.502,
+          "p90": 3249.351,
+          "p95": 3764.083,
+          "p99": 4545.269,
+          "max": 5055.351
+        },
+        "concurrency": 50,
+        "status_distribution": {
+          "200": 158
+        },
+        "errors": {},
+        "resources": {
+          "samples": 27,
+          "process_cpu_percent_avg": 21.53,
+          "process_cpu_percent_peak": 177.6,
+          "process_memory_mb_avg": 213.35,
+          "process_memory_mb_peak": 215.43,
+          "system_cpu_percent_avg": 55.8,
+          "system_cpu_percent_peak": 96.5,
+          "system_available_ram_mb_min": 551.4,
+          "db_size_mb_end": 4.695,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 31,
+            "requests_ok": 31,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.151,
+            "throughput_rps": 4.34,
+            "successful_rps": 4.34,
+            "latency_ms": {
+              "min": 221.21,
+              "avg": 1659.629,
+              "median": 1701.179,
+              "p90": 2671.134,
+              "p95": 3228.03,
+              "p99": 4454.423,
+              "max": 4975.609
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 32,
+            "requests_ok": 32,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.151,
+            "throughput_rps": 4.47,
+            "successful_rps": 4.47,
+            "latency_ms": {
+              "min": 176.031,
+              "avg": 1950.478,
+              "median": 1898.586,
+              "p90": 3014.079,
+              "p95": 3930.427,
+              "p99": 4191.029,
+              "max": 4220.627
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 32,
+            "requests_ok": 32,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.151,
+            "throughput_rps": 4.47,
+            "successful_rps": 4.47,
+            "latency_ms": {
+              "min": 207.823,
+              "avg": 1828.191,
+              "median": 1572.447,
+              "p90": 3544.919,
+              "p95": 3791.628,
+              "p99": 4694.814,
+              "max": 5055.351
+            }
+          },
+          "GET /health": {
+            "requests_total": 32,
+            "requests_ok": 32,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.151,
+            "throughput_rps": 4.47,
+            "successful_rps": 4.47,
+            "latency_ms": {
+              "min": 308.561,
+              "avg": 1526.695,
+              "median": 1120.96,
+              "p90": 2887.653,
+              "p95": 3400.223,
+              "p99": 3714.173,
+              "max": 3762.843
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 31,
+            "requests_ok": 31,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.151,
+            "throughput_rps": 4.34,
+            "successful_rps": 4.34,
+            "latency_ms": {
+              "min": 273.339,
+              "avg": 1697.927,
+              "median": 1539.867,
+              "p90": 3503.917,
+              "p95": 3912.354,
+              "p99": 4138.733,
+              "max": 4158.949
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "1.5-2.0",
+            "count": 7,
+            "avg_ms": 1101.06,
+            "p95_ms": 1148.903
+          },
+          {
+            "window_s": "2.0-2.5",
+            "count": 13,
+            "avg_ms": 1323.62,
+            "p95_ms": 1737.437
+          },
+          {
+            "window_s": "2.5-3.0",
+            "count": 39,
+            "avg_ms": 1592.39,
+            "p95_ms": 2088.627
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 14,
+            "avg_ms": 574.47,
+            "p95_ms": 903.314
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 15,
+            "avg_ms": 979.01,
+            "p95_ms": 1794.29
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 13,
+            "avg_ms": 1238.44,
+            "p95_ms": 1892.347
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 7,
+            "avg_ms": 1364.12,
+            "p95_ms": 2262.402
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 7,
+            "avg_ms": 1848.21,
+            "p95_ms": 3004.367
+          },
+          {
+            "window_s": "5.5-6.0",
+            "count": 5,
+            "avg_ms": 2133.57,
+            "p95_ms": 2990.24
+          },
+          {
+            "window_s": "6.0-6.5",
+            "count": 16,
+            "avg_ms": 2608.83,
+            "p95_ms": 3764.91
+          },
+          {
+            "window_s": "6.5-7.0",
+            "count": 13,
+            "avg_ms": 3068.05,
+            "p95_ms": 4465.333
+          },
+          {
+            "window_s": "7.0-7.5",
+            "count": 9,
+            "avg_ms": 3692.26,
+            "p95_ms": 4721.462
+          }
+        ]
+      }
+    ],
+    "db_integrity": "ok",
+    "db_health_after": {
+      "ok": true,
+      "latency_ms": 0.32,
+      "dialect": "sqlite"
+    },
+    "db_files_after": {
+      "db_size_bytes": 4923304,
+      "db_size_mb": 4.695,
+      "open_db_file_handles": 0
+    }
+  },
+  "stress_test": {
+    "stages": [
+      {
+        "requests_total": 60,
+        "requests_ok": 60,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 4.211,
+        "throughput_rps": 14.25,
+        "successful_rps": 14.25,
+        "latency_ms": {
+          "min": 170.99,
+          "avg": 560.289,
+          "median": 337.852,
+          "p90": 1152.288,
+          "p95": 1677.981,
+          "p99": 2448.688,
+          "max": 2817.269
+        },
+        "concurrency": 10,
+        "status_distribution": {
+          "200": 53,
+          "201": 7
+        },
+        "errors": {},
+        "resources": {
+          "samples": 16,
+          "process_cpu_percent_avg": 44.23,
+          "process_cpu_percent_peak": 105.4,
+          "process_memory_mb_avg": 215.56,
+          "process_memory_mb_peak": 215.81,
+          "system_cpu_percent_avg": 49.73,
+          "system_cpu_percent_peak": 82.0,
+          "system_available_ram_mb_min": 614.3,
+          "db_size_mb_end": 4.836,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 8,
+            "requests_ok": 8,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 4.211,
+            "throughput_rps": 1.9,
+            "successful_rps": 1.9,
+            "latency_ms": {
+              "min": 170.99,
+              "avg": 656.657,
+              "median": 389.508,
+              "p90": 1211.408,
+              "p95": 2014.339,
+              "p99": 2656.683,
+              "max": 2817.269
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 8,
+            "requests_ok": 8,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 4.211,
+            "throughput_rps": 1.9,
+            "successful_rps": 1.9,
+            "latency_ms": {
+              "min": 228.703,
+              "avg": 643.438,
+              "median": 278.307,
+              "p90": 1352.706,
+              "p95": 1772.631,
+              "p99": 2108.571,
+              "max": 2192.556
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 8,
+            "requests_ok": 8,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 4.211,
+            "throughput_rps": 1.9,
+            "successful_rps": 1.9,
+            "latency_ms": {
+              "min": 226.713,
+              "avg": 350.442,
+              "median": 310.624,
+              "p90": 545.558,
+              "p95": 555.423,
+              "p99": 563.315,
+              "max": 565.288
+            }
+          },
+          "GET /api/v1/invariants": {
+            "requests_total": 7,
+            "requests_ok": 7,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 4.211,
+            "throughput_rps": 1.66,
+            "successful_rps": 1.66,
+            "latency_ms": {
+              "min": 223.851,
+              "avg": 677.222,
+              "median": 360.933,
+              "p90": 1504.461,
+              "p95": 1757.494,
+              "p99": 1959.92,
+              "max": 2010.526
+            }
+          },
+          "GET /health": {
+            "requests_total": 8,
+            "requests_ok": 8,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 4.211,
+            "throughput_rps": 1.9,
+            "successful_rps": 1.9,
+            "latency_ms": {
+              "min": 227.463,
+              "avg": 451.17,
+              "median": 271.338,
+              "p90": 770.237,
+              "p95": 1215.358,
+              "p99": 1571.454,
+              "max": 1660.479
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 7,
+            "requests_ok": 7,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 4.211,
+            "throughput_rps": 1.66,
+            "successful_rps": 1.66,
+            "latency_ms": {
+              "min": 283.157,
+              "avg": 492.583,
+              "median": 329.592,
+              "p90": 874.003,
+              "p95": 1012.323,
+              "p99": 1122.98,
+              "max": 1150.644
+            }
+          },
+          "POST /api/v1/conversations": {
+            "requests_total": 7,
+            "requests_ok": 7,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 4.211,
+            "throughput_rps": 1.66,
+            "successful_rps": 1.66,
+            "latency_ms": {
+              "min": 377.695,
+              "avg": 717.055,
+              "median": 601.949,
+              "p90": 1096.621,
+              "p95": 1152.783,
+              "p99": 1197.713,
+              "max": 1208.945
+            }
+          },
+          "POST /api/v1/conversations/{id}/analyze": {
+            "requests_total": 7,
+            "requests_ok": 7,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 4.211,
+            "throughput_rps": 1.66,
+            "successful_rps": 1.66,
+            "latency_ms": {
+              "min": 315.221,
+              "avg": 513.669,
+              "median": 461.996,
+              "p90": 802.008,
+              "p95": 848.738,
+              "p99": 886.121,
+              "max": 895.467
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "1.0-1.5",
+            "count": 12,
+            "avg_ms": 382.15,
+            "p95_ms": 615.7
+          },
+          {
+            "window_s": "1.5-2.0",
+            "count": 8,
+            "avg_ms": 568.28,
+            "p95_ms": 923.025
+          },
+          {
+            "window_s": "2.0-2.5",
+            "count": 6,
+            "avg_ms": 474.8,
+            "p95_ms": 843.995
+          },
+          {
+            "window_s": "2.5-3.0",
+            "count": 7,
+            "avg_ms": 507.73,
+            "p95_ms": 913.891
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 9,
+            "avg_ms": 427.96,
+            "p95_ms": 1147.365
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 8,
+            "avg_ms": 738.06,
+            "p95_ms": 1848.292
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 10,
+            "avg_ms": 832.63,
+            "p95_ms": 2454.235
+          }
+        ]
+      },
+      {
+        "requests_total": 82,
+        "requests_ok": 82,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 5.105,
+        "throughput_rps": 16.06,
+        "successful_rps": 16.06,
+        "latency_ms": {
+          "min": 228.567,
+          "avg": 1076.782,
+          "median": 966.253,
+          "p90": 1812.371,
+          "p95": 2261.755,
+          "p99": 2806.222,
+          "max": 3083.306
+        },
+        "concurrency": 25,
+        "status_distribution": {
+          "200": 72,
+          "201": 10
+        },
+        "errors": {},
+        "resources": {
+          "samples": 19,
+          "process_cpu_percent_avg": 35.11,
+          "process_cpu_percent_peak": 112.3,
+          "process_memory_mb_avg": 215.53,
+          "process_memory_mb_peak": 216.02,
+          "system_cpu_percent_avg": 36.88,
+          "system_cpu_percent_peak": 54.7,
+          "system_available_ram_mb_min": 688.2,
+          "db_size_mb_end": 4.973,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 10,
+            "requests_ok": 10,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.105,
+            "throughput_rps": 1.96,
+            "successful_rps": 1.96,
+            "latency_ms": {
+              "min": 414.474,
+              "avg": 1215.52,
+              "median": 948.311,
+              "p90": 1948.758,
+              "p95": 2516.032,
+              "p99": 2969.851,
+              "max": 3083.306
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 10,
+            "requests_ok": 10,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.105,
+            "throughput_rps": 1.96,
+            "successful_rps": 1.96,
+            "latency_ms": {
+              "min": 547.487,
+              "avg": 1288.185,
+              "median": 966.253,
+              "p90": 2285.318,
+              "p95": 2414.806,
+              "p99": 2518.396,
+              "max": 2544.294
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 11,
+            "requests_ok": 11,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.105,
+            "throughput_rps": 2.15,
+            "successful_rps": 2.15,
+            "latency_ms": {
+              "min": 497.034,
+              "avg": 1065.13,
+              "median": 1020.3,
+              "p90": 1663.308,
+              "p95": 1793.492,
+              "p99": 1897.639,
+              "max": 1923.676
+            }
+          },
+          "GET /api/v1/invariants": {
+            "requests_total": 10,
+            "requests_ok": 10,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.105,
+            "throughput_rps": 1.96,
+            "successful_rps": 1.96,
+            "latency_ms": {
+              "min": 328.713,
+              "avg": 706.787,
+              "median": 615.38,
+              "p90": 877.099,
+              "p95": 1297.476,
+              "p99": 1633.777,
+              "max": 1717.852
+            }
+          },
+          "GET /health": {
+            "requests_total": 11,
+            "requests_ok": 11,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.105,
+            "throughput_rps": 2.15,
+            "successful_rps": 2.15,
+            "latency_ms": {
+              "min": 228.567,
+              "avg": 782.146,
+              "median": 707.78,
+              "p90": 1240.324,
+              "p95": 1395.056,
+              "p99": 1518.841,
+              "max": 1549.788
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 10,
+            "requests_ok": 10,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.105,
+            "throughput_rps": 1.96,
+            "successful_rps": 1.96,
+            "latency_ms": {
+              "min": 358.845,
+              "avg": 844.145,
+              "median": 577.307,
+              "p90": 1524.9,
+              "p95": 1617.015,
+              "p99": 1690.707,
+              "max": 1709.129
+            }
+          },
+          "POST /api/v1/conversations": {
+            "requests_total": 10,
+            "requests_ok": 10,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.105,
+            "throughput_rps": 1.96,
+            "successful_rps": 1.96,
+            "latency_ms": {
+              "min": 706.23,
+              "avg": 1325.164,
+              "median": 1315.174,
+              "p90": 1802.937,
+              "p95": 2178.724,
+              "p99": 2479.354,
+              "max": 2554.511
+            }
+          },
+          "POST /api/v1/conversations/{id}/analyze": {
+            "requests_total": 10,
+            "requests_ok": 10,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 5.105,
+            "throughput_rps": 1.96,
+            "successful_rps": 1.96,
+            "latency_ms": {
+              "min": 403.834,
+              "avg": 1417.805,
+              "median": 1307.709,
+              "p90": 2309.949,
+              "p95": 2525.588,
+              "p99": 2698.099,
+              "max": 2741.227
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "1.0-1.5",
+            "count": 4,
+            "avg_ms": 358.44,
+            "p95_ms": 476.709
+          },
+          {
+            "window_s": "1.5-2.0",
+            "count": 16,
+            "avg_ms": 630.68,
+            "p95_ms": 961.608
+          },
+          {
+            "window_s": "2.0-2.5",
+            "count": 13,
+            "avg_ms": 929.06,
+            "p95_ms": 1358.029
+          },
+          {
+            "window_s": "2.5-3.0",
+            "count": 8,
+            "avg_ms": 802.32,
+            "p95_ms": 1315.745
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 8,
+            "avg_ms": 1138.63,
+            "p95_ms": 1642.323
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 8,
+            "avg_ms": 1295.59,
+            "p95_ms": 1689.286
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 10,
+            "avg_ms": 1127.76,
+            "p95_ms": 2414.806
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 12,
+            "avg_ms": 1910.55,
+            "p95_ms": 2895.162
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 3,
+            "avg_ms": 1532.36,
+            "p95_ms": 1673.21
+          }
+        ]
+      },
+      {
+        "requests_total": 119,
+        "requests_ok": 119,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 6.401,
+        "throughput_rps": 18.59,
+        "successful_rps": 18.59,
+        "latency_ms": {
+          "min": 213.139,
+          "avg": 1787.921,
+          "median": 1599.373,
+          "p90": 2949.085,
+          "p95": 3306.904,
+          "p99": 3795.27,
+          "max": 3975.666
+        },
+        "concurrency": 50,
+        "status_distribution": {
+          "200": 104,
+          "201": 15
+        },
+        "errors": {},
+        "resources": {
+          "samples": 25,
+          "process_cpu_percent_avg": 51.81,
+          "process_cpu_percent_peak": 209.4,
+          "process_memory_mb_avg": 222.1,
+          "process_memory_mb_peak": 224.71,
+          "system_cpu_percent_avg": 37.26,
+          "system_cpu_percent_peak": 71.0,
+          "system_available_ram_mb_min": 743.9,
+          "db_size_mb_end": 5.098,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 15,
+            "requests_ok": 15,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.401,
+            "throughput_rps": 2.34,
+            "successful_rps": 2.34,
+            "latency_ms": {
+              "min": 618.463,
+              "avg": 1734.156,
+              "median": 1796.01,
+              "p90": 2243.212,
+              "p95": 2450.777,
+              "p99": 2630.7,
+              "max": 2675.681
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 15,
+            "requests_ok": 15,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.401,
+            "throughput_rps": 2.34,
+            "successful_rps": 2.34,
+            "latency_ms": {
+              "min": 1171.181,
+              "avg": 2296.774,
+              "median": 1989.855,
+              "p90": 3358.592,
+              "p95": 3592.52,
+              "p99": 3899.037,
+              "max": 3975.666
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 15,
+            "requests_ok": 15,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.401,
+            "throughput_rps": 2.34,
+            "successful_rps": 2.34,
+            "latency_ms": {
+              "min": 860.263,
+              "avg": 1603.547,
+              "median": 1269.45,
+              "p90": 2816.948,
+              "p95": 3208.391,
+              "p99": 3375.546,
+              "max": 3417.335
+            }
+          },
+          "GET /api/v1/invariants": {
+            "requests_total": 14,
+            "requests_ok": 14,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.401,
+            "throughput_rps": 2.19,
+            "successful_rps": 2.19,
+            "latency_ms": {
+              "min": 881.585,
+              "avg": 1505.794,
+              "median": 1403.747,
+              "p90": 2251.6,
+              "p95": 2440.729,
+              "p99": 2663.613,
+              "max": 2719.335
+            }
+          },
+          "GET /health": {
+            "requests_total": 15,
+            "requests_ok": 15,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.401,
+            "throughput_rps": 2.34,
+            "successful_rps": 2.34,
+            "latency_ms": {
+              "min": 213.139,
+              "avg": 1235.992,
+              "median": 972.824,
+              "p90": 2465.504,
+              "p95": 2992.386,
+              "p99": 3234.184,
+              "max": 3294.634
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 15,
+            "requests_ok": 15,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.401,
+            "throughput_rps": 2.34,
+            "successful_rps": 2.34,
+            "latency_ms": {
+              "min": 775.852,
+              "avg": 1721.237,
+              "median": 1381.133,
+              "p90": 2697.295,
+              "p95": 3194.079,
+              "p99": 3708.239,
+              "max": 3836.779
+            }
+          },
+          "POST /api/v1/conversations": {
+            "requests_total": 15,
+            "requests_ok": 15,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.401,
+            "throughput_rps": 2.34,
+            "successful_rps": 2.34,
+            "latency_ms": {
+              "min": 976.787,
+              "avg": 2124.795,
+              "median": 2168.532,
+              "p90": 2968.101,
+              "p95": 3231.468,
+              "p99": 3531.23,
+              "max": 3606.17
+            }
+          },
+          "POST /api/v1/conversations/{id}/analyze": {
+            "requests_total": 15,
+            "requests_ok": 15,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.401,
+            "throughput_rps": 2.34,
+            "successful_rps": 2.34,
+            "latency_ms": {
+              "min": 1066.289,
+              "avg": 2062.264,
+              "median": 1975.492,
+              "p90": 2919.439,
+              "p95": 3222.224,
+              "p99": 3382.11,
+              "max": 3422.081
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "1.5-2.0",
+            "count": 8,
+            "avg_ms": 865.27,
+            "p95_ms": 1187.299
+          },
+          {
+            "window_s": "2.0-2.5",
+            "count": 16,
+            "avg_ms": 1215.61,
+            "p95_ms": 1510.625
+          },
+          {
+            "window_s": "2.5-3.0",
+            "count": 14,
+            "avg_ms": 1493.21,
+            "p95_ms": 1976.643
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 18,
+            "avg_ms": 1649.03,
+            "p95_ms": 2346.217
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 13,
+            "avg_ms": 1990.92,
+            "p95_ms": 2942.987
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 9,
+            "avg_ms": 1494.98,
+            "p95_ms": 2632.726
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 9,
+            "avg_ms": 1579.2,
+            "p95_ms": 2178.942
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 11,
+            "avg_ms": 2003.64,
+            "p95_ms": 2697.508
+          },
+          {
+            "window_s": "5.5-6.0",
+            "count": 12,
+            "avg_ms": 2575.26,
+            "p95_ms": 3349.849
+          },
+          {
+            "window_s": "6.0-6.5",
+            "count": 9,
+            "avg_ms": 3256.72,
+            "p95_ms": 3920.111
+          }
+        ]
+      },
+      {
+        "requests_total": 133,
+        "requests_ok": 133,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 7.432,
+        "throughput_rps": 17.9,
+        "successful_rps": 17.9,
+        "latency_ms": {
+          "min": 530.968,
+          "avg": 2600.328,
+          "median": 2643.572,
+          "p90": 3823.501,
+          "p95": 4091.257,
+          "p99": 5209.638,
+          "max": 5339.995
+        },
+        "concurrency": 75,
+        "status_distribution": {
+          "200": 117,
+          "201": 16
+        },
+        "errors": {},
+        "resources": {
+          "samples": 28,
+          "process_cpu_percent_avg": 53.61,
+          "process_cpu_percent_peak": 193.1,
+          "process_memory_mb_avg": 225.48,
+          "process_memory_mb_peak": 227.59,
+          "system_cpu_percent_avg": 48.37,
+          "system_cpu_percent_peak": 82.8,
+          "system_available_ram_mb_min": 688.4,
+          "db_size_mb_end": 5.658,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 17,
+            "requests_ok": 17,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.432,
+            "throughput_rps": 2.29,
+            "successful_rps": 2.29,
+            "latency_ms": {
+              "min": 1974.624,
+              "avg": 2902.922,
+              "median": 2764.417,
+              "p90": 3683.533,
+              "p95": 4281.721,
+              "p99": 5073.34,
+              "max": 5271.245
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 17,
+            "requests_ok": 17,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.432,
+            "throughput_rps": 2.29,
+            "successful_rps": 2.29,
+            "latency_ms": {
+              "min": 1359.735,
+              "avg": 2764.129,
+              "median": 2847.902,
+              "p90": 3205.577,
+              "p95": 3772.755,
+              "p99": 5026.547,
+              "max": 5339.995
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 17,
+            "requests_ok": 17,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.432,
+            "throughput_rps": 2.29,
+            "successful_rps": 2.29,
+            "latency_ms": {
+              "min": 1344.115,
+              "avg": 2486.158,
+              "median": 1749.7,
+              "p90": 4164.269,
+              "p95": 4887.341,
+              "p99": 5040.447,
+              "max": 5078.724
+            }
+          },
+          "GET /api/v1/invariants": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.432,
+            "throughput_rps": 2.15,
+            "successful_rps": 2.15,
+            "latency_ms": {
+              "min": 1621.515,
+              "avg": 2369.315,
+              "median": 2214.794,
+              "p90": 2732.251,
+              "p95": 3509.396,
+              "p99": 4713.806,
+              "max": 5014.909
+            }
+          },
+          "GET /health": {
+            "requests_total": 17,
+            "requests_ok": 17,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.432,
+            "throughput_rps": 2.29,
+            "successful_rps": 2.29,
+            "latency_ms": {
+              "min": 530.968,
+              "avg": 1677.15,
+              "median": 1095.081,
+              "p90": 3390.022,
+              "p95": 3653.743,
+              "p99": 4017.217,
+              "max": 4108.085
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 17,
+            "requests_ok": 17,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.432,
+            "throughput_rps": 2.29,
+            "successful_rps": 2.29,
+            "latency_ms": {
+              "min": 1454.115,
+              "avg": 2060.157,
+              "median": 1816.006,
+              "p90": 2918.757,
+              "p95": 3372.31,
+              "p99": 3781.125,
+              "max": 3883.329
+            }
+          },
+          "POST /api/v1/conversations": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.432,
+            "throughput_rps": 2.15,
+            "successful_rps": 2.15,
+            "latency_ms": {
+              "min": 2447.438,
+              "avg": 3414.674,
+              "median": 3603.425,
+              "p90": 3915.719,
+              "p95": 3995.479,
+              "p99": 4019.076,
+              "max": 4024.975
+            }
+          },
+          "POST /api/v1/conversations/{id}/analyze": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.432,
+            "throughput_rps": 2.15,
+            "successful_rps": 2.15,
+            "latency_ms": {
+              "min": 1546.709,
+              "avg": 3197.565,
+              "median": 3317.814,
+              "p90": 3929.959,
+              "p95": 4238.846,
+              "p99": 4619.986,
+              "max": 4715.272
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "1.5-2.0",
+            "count": 5,
+            "avg_ms": 1127.12,
+            "p95_ms": 1208.709
+          },
+          {
+            "window_s": "2.0-2.5",
+            "count": 12,
+            "avg_ms": 1272.27,
+            "p95_ms": 1691.285
+          },
+          {
+            "window_s": "2.5-3.0",
+            "count": 12,
+            "avg_ms": 1652.26,
+            "p95_ms": 1926.318
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 13,
+            "avg_ms": 2097.92,
+            "p95_ms": 2541.437
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 16,
+            "avg_ms": 2725.29,
+            "p95_ms": 3080.817
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 16,
+            "avg_ms": 2903.6,
+            "p95_ms": 3673.701
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 13,
+            "avg_ms": 3243.96,
+            "p95_ms": 4023.404
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 11,
+            "avg_ms": 2274.7,
+            "p95_ms": 3393.719
+          },
+          {
+            "window_s": "5.5-6.0",
+            "count": 8,
+            "avg_ms": 2519.82,
+            "p95_ms": 3202.046
+          },
+          {
+            "window_s": "6.0-6.5",
+            "count": 6,
+            "avg_ms": 3012.19,
+            "p95_ms": 3446.756
+          },
+          {
+            "window_s": "6.5-7.0",
+            "count": 8,
+            "avg_ms": 3425.82,
+            "p95_ms": 4668.432
+          },
+          {
+            "window_s": "7.0-7.5",
+            "count": 13,
+            "avg_ms": 4226.7,
+            "p95_ms": 5298.745
+          }
+        ]
+      },
+      {
+        "requests_total": 128,
+        "requests_ok": 128,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 6.36,
+        "throughput_rps": 20.13,
+        "successful_rps": 20.13,
+        "latency_ms": {
+          "min": 324.124,
+          "avg": 2764.607,
+          "median": 2780.35,
+          "p90": 3824.664,
+          "p95": 4311.838,
+          "p99": 4687.432,
+          "max": 4786.599
+        },
+        "concurrency": 100,
+        "status_distribution": {
+          "200": 112,
+          "201": 16
+        },
+        "errors": {},
+        "resources": {
+          "samples": 25,
+          "process_cpu_percent_avg": 60.9,
+          "process_cpu_percent_peak": 164.5,
+          "process_memory_mb_avg": 219.77,
+          "process_memory_mb_peak": 233.43,
+          "system_cpu_percent_avg": 43.24,
+          "system_cpu_percent_peak": 83.6,
+          "system_available_ram_mb_min": 620.6,
+          "db_size_mb_end": 6.013,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.36,
+            "throughput_rps": 2.52,
+            "successful_rps": 2.52,
+            "latency_ms": {
+              "min": 2222.934,
+              "avg": 3103.998,
+              "median": 3198.947,
+              "p90": 3397.315,
+              "p95": 3442.614,
+              "p99": 3498.882,
+              "max": 3512.949
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.36,
+            "throughput_rps": 2.52,
+            "successful_rps": 2.52,
+            "latency_ms": {
+              "min": 1349.041,
+              "avg": 3031.79,
+              "median": 3166.98,
+              "p90": 3540.097,
+              "p95": 3593.248,
+              "p99": 3644.499,
+              "max": 3657.312
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.36,
+            "throughput_rps": 2.52,
+            "successful_rps": 2.52,
+            "latency_ms": {
+              "min": 1570.534,
+              "avg": 2190.074,
+              "median": 2106.849,
+              "p90": 2481.124,
+              "p95": 2641.713,
+              "p99": 3008.799,
+              "max": 3100.571
+            }
+          },
+          "GET /api/v1/invariants": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.36,
+            "throughput_rps": 2.52,
+            "successful_rps": 2.52,
+            "latency_ms": {
+              "min": 1785.701,
+              "avg": 2670.021,
+              "median": 2715.83,
+              "p90": 3081.923,
+              "p95": 3153.351,
+              "p99": 3235.677,
+              "max": 3256.259
+            }
+          },
+          "GET /health": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.36,
+            "throughput_rps": 2.52,
+            "successful_rps": 2.52,
+            "latency_ms": {
+              "min": 324.124,
+              "avg": 1598.172,
+              "median": 1638.745,
+              "p90": 1959.362,
+              "p95": 2121.227,
+              "p99": 2420.103,
+              "max": 2494.822
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.36,
+            "throughput_rps": 2.52,
+            "successful_rps": 2.52,
+            "latency_ms": {
+              "min": 1372.237,
+              "avg": 2349.611,
+              "median": 2386.657,
+              "p90": 2875.774,
+              "p95": 2908.42,
+              "p99": 2925.639,
+              "max": 2929.943
+            }
+          },
+          "POST /api/v1/conversations": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.36,
+            "throughput_rps": 2.52,
+            "successful_rps": 2.52,
+            "latency_ms": {
+              "min": 2347.905,
+              "avg": 3674.361,
+              "median": 3652.682,
+              "p90": 4668.112,
+              "p95": 4729.234,
+              "p99": 4775.126,
+              "max": 4786.599
+            }
+          },
+          "POST /api/v1/conversations/{id}/analyze": {
+            "requests_total": 16,
+            "requests_ok": 16,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 6.36,
+            "throughput_rps": 2.52,
+            "successful_rps": 2.52,
+            "latency_ms": {
+              "min": 2067.482,
+              "avg": 3498.83,
+              "median": 3548.94,
+              "p90": 4330.356,
+              "p95": 4406.852,
+              "p99": 4576.036,
+              "max": 4618.332
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "2.5-3.0",
+            "count": 1,
+            "avg_ms": 1875.73,
+            "p95_ms": 1875.733
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 15,
+            "avg_ms": 1585.86,
+            "p95_ms": 2134.952
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 12,
+            "avg_ms": 2242.09,
+            "p95_ms": 2674.379
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 25,
+            "avg_ms": 2741.39,
+            "p95_ms": 3297.441
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 22,
+            "avg_ms": 3004.53,
+            "p95_ms": 3653.041
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 22,
+            "avg_ms": 3081.54,
+            "p95_ms": 4088.742
+          },
+          {
+            "window_s": "5.5-6.0",
+            "count": 20,
+            "avg_ms": 3430.15,
+            "p95_ms": 4634.136
+          },
+          {
+            "window_s": "6.0-6.5",
+            "count": 11,
+            "avg_ms": 2751.79,
+            "p95_ms": 3905.341
+          }
+        ]
+      },
+      {
+        "requests_total": 162,
+        "requests_ok": 162,
+        "requests_failed": 0,
+        "success_rate_pct": 100.0,
+        "error_rate_pct": 0.0,
+        "timeouts": 0,
+        "timeout_rate_pct": 0.0,
+        "duration_s": 7.654,
+        "throughput_rps": 21.17,
+        "successful_rps": 21.17,
+        "latency_ms": {
+          "min": 392.188,
+          "avg": 3424.333,
+          "median": 3585.116,
+          "p90": 4610.424,
+          "p95": 4886.708,
+          "p99": 5460.087,
+          "max": 5756.391
+        },
+        "concurrency": 125,
+        "status_distribution": {
+          "200": 142,
+          "201": 20
+        },
+        "errors": {},
+        "resources": {
+          "samples": 29,
+          "process_cpu_percent_avg": 65.31,
+          "process_cpu_percent_peak": 212.6,
+          "process_memory_mb_avg": 227.31,
+          "process_memory_mb_peak": 231.63,
+          "system_cpu_percent_avg": 35.46,
+          "system_cpu_percent_peak": 76.3,
+          "system_available_ram_mb_min": 666.6,
+          "db_size_mb_end": 6.228,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 20,
+            "requests_ok": 20,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.654,
+            "throughput_rps": 2.61,
+            "successful_rps": 2.61,
+            "latency_ms": {
+              "min": 2719.831,
+              "avg": 4126.457,
+              "median": 4154.092,
+              "p90": 4455.05,
+              "p95": 4462.179,
+              "p99": 4513.595,
+              "max": 4526.449
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 20,
+            "requests_ok": 20,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.654,
+            "throughput_rps": 2.61,
+            "successful_rps": 2.61,
+            "latency_ms": {
+              "min": 2806.446,
+              "avg": 4106.285,
+              "median": 4211.44,
+              "p90": 4494.99,
+              "p95": 4670.706,
+              "p99": 4730.78,
+              "max": 4745.799
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 21,
+            "requests_ok": 21,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.654,
+            "throughput_rps": 2.74,
+            "successful_rps": 2.74,
+            "latency_ms": {
+              "min": 1789.758,
+              "avg": 2548.167,
+              "median": 2294.059,
+              "p90": 4048.923,
+              "p95": 4222.328,
+              "p99": 4730.264,
+              "max": 4857.249
+            }
+          },
+          "GET /api/v1/invariants": {
+            "requests_total": 20,
+            "requests_ok": 20,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.654,
+            "throughput_rps": 2.61,
+            "successful_rps": 2.61,
+            "latency_ms": {
+              "min": 2679.319,
+              "avg": 3264.203,
+              "median": 3287.758,
+              "p90": 3553.628,
+              "p95": 3682.259,
+              "p99": 4230.135,
+              "max": 4367.103
+            }
+          },
+          "GET /health": {
+            "requests_total": 21,
+            "requests_ok": 21,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.654,
+            "throughput_rps": 2.74,
+            "successful_rps": 2.74,
+            "latency_ms": {
+              "min": 392.188,
+              "avg": 1840.363,
+              "median": 1563.135,
+              "p90": 3566.569,
+              "p95": 3681.009,
+              "p99": 3885.437,
+              "max": 3936.544
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 20,
+            "requests_ok": 20,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.654,
+            "throughput_rps": 2.61,
+            "successful_rps": 2.61,
+            "latency_ms": {
+              "min": 2094.693,
+              "avg": 2999.835,
+              "median": 2927.005,
+              "p90": 3665.7,
+              "p95": 3747.636,
+              "p99": 3786.116,
+              "max": 3795.736
+            }
+          },
+          "POST /api/v1/conversations": {
+            "requests_total": 20,
+            "requests_ok": 20,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.654,
+            "throughput_rps": 2.61,
+            "successful_rps": 2.61,
+            "latency_ms": {
+              "min": 2989.753,
+              "avg": 4507.822,
+              "median": 4547.041,
+              "p90": 5431.13,
+              "p95": 5532.766,
+              "p99": 5711.666,
+              "max": 5756.391
+            }
+          },
+          "POST /api/v1/conversations/{id}/analyze": {
+            "requests_total": 20,
+            "requests_ok": 20,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 7.654,
+            "throughput_rps": 2.61,
+            "successful_rps": 2.61,
+            "latency_ms": {
+              "min": 2501.622,
+              "avg": 4124.54,
+              "median": 4234.135,
+              "p90": 4787.352,
+              "p95": 4900.768,
+              "p99": 4984.839,
+              "max": 5005.856
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "2.5-3.0",
+            "count": 13,
+            "avg_ms": 1585.57,
+            "p95_ms": 1997.969
+          },
+          {
+            "window_s": "3.0-3.5",
+            "count": 10,
+            "avg_ms": 1786.9,
+            "p95_ms": 2447.274
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 14,
+            "avg_ms": 2208.08,
+            "p95_ms": 2980.068
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 8,
+            "avg_ms": 3198.87,
+            "p95_ms": 3614.756
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 15,
+            "avg_ms": 3332.4,
+            "p95_ms": 3956.504
+          },
+          {
+            "window_s": "5.0-5.5",
+            "count": 21,
+            "avg_ms": 4194.1,
+            "p95_ms": 4558.39
+          },
+          {
+            "window_s": "5.5-6.0",
+            "count": 27,
+            "avg_ms": 3841.03,
+            "p95_ms": 4698.157
+          },
+          {
+            "window_s": "6.0-6.5",
+            "count": 27,
+            "avg_ms": 3880.13,
+            "p95_ms": 4766.495
+          },
+          {
+            "window_s": "6.5-7.0",
+            "count": 15,
+            "avg_ms": 4241.66,
+            "p95_ms": 5591.615
+          },
+          {
+            "window_s": "7.0-7.5",
+            "count": 7,
+            "avg_ms": 4000.93,
+            "p95_ms": 4337.66
+          },
+          {
+            "window_s": "7.5-8.0",
+            "count": 5,
+            "avg_ms": 4318.34,
+            "p95_ms": 4834.583
+          }
+        ]
+      },
+      {
+        "requests_total": 173,
+        "requests_ok": 44,
+        "requests_failed": 129,
+        "success_rate_pct": 25.434,
+        "error_rate_pct": 74.566,
+        "timeouts": 129,
+        "timeout_rate_pct": 74.566,
+        "duration_s": 14.966,
+        "throughput_rps": 11.56,
+        "successful_rps": 2.94,
+        "latency_ms": {
+          "min": 419.033,
+          "avg": 9483.121,
+          "median": 11684.424,
+          "p90": 12556.853,
+          "p95": 12702.069,
+          "p99": 13037.493,
+          "max": 13312.316
+        },
+        "concurrency": 150,
+        "status_distribution": {
+          "200": 44,
+          "TIMEOUT": 129
+        },
+        "errors": {
+          "ReadTimeout": 129
+        },
+        "resources": {
+          "samples": 57,
+          "process_cpu_percent_avg": 17.28,
+          "process_cpu_percent_peak": 187.8,
+          "process_memory_mb_avg": 237.97,
+          "process_memory_mb_peak": 241.84,
+          "system_cpu_percent_avg": 29.1,
+          "system_cpu_percent_peak": 81.8,
+          "system_available_ram_mb_min": 724.6,
+          "db_size_mb_end": 6.451,
+          "open_db_file_handles_peak": 0
+        },
+        "by_endpoint": {
+          "GET /api/v1/alerts": {
+            "requests_total": 22,
+            "requests_ok": 0,
+            "requests_failed": 22,
+            "success_rate_pct": 0.0,
+            "error_rate_pct": 100.0,
+            "timeouts": 22,
+            "timeout_rate_pct": 100.0,
+            "duration_s": 14.966,
+            "throughput_rps": 1.47,
+            "successful_rps": 0.0,
+            "latency_ms": {
+              "min": 10299.785,
+              "avg": 11855.135,
+              "median": 11909.067,
+              "p90": 12482.233,
+              "p95": 12590.608,
+              "p99": 12667.199,
+              "max": 12686.137
+            }
+          },
+          "GET /api/v1/conversations": {
+            "requests_total": 22,
+            "requests_ok": 0,
+            "requests_failed": 22,
+            "success_rate_pct": 0.0,
+            "error_rate_pct": 100.0,
+            "timeouts": 22,
+            "timeout_rate_pct": 100.0,
+            "duration_s": 14.966,
+            "throughput_rps": 1.47,
+            "successful_rps": 0.0,
+            "latency_ms": {
+              "min": 10770.042,
+              "avg": 11936.031,
+              "median": 11920.045,
+              "p90": 12494.074,
+              "p95": 12617.631,
+              "p99": 13167.717,
+              "max": 13312.316
+            }
+          },
+          "GET /api/v1/dashboard/overview": {
+            "requests_total": 22,
+            "requests_ok": 19,
+            "requests_failed": 3,
+            "success_rate_pct": 86.364,
+            "error_rate_pct": 13.636,
+            "timeouts": 3,
+            "timeout_rate_pct": 13.636,
+            "duration_s": 14.966,
+            "throughput_rps": 1.47,
+            "successful_rps": 1.27,
+            "latency_ms": {
+              "min": 1988.966,
+              "avg": 3733.217,
+              "median": 2772.667,
+              "p90": 9536.476,
+              "p95": 10597.438,
+              "p99": 11159.675,
+              "max": 11304.218
+            }
+          },
+          "GET /api/v1/invariants": {
+            "requests_total": 21,
+            "requests_ok": 1,
+            "requests_failed": 20,
+            "success_rate_pct": 4.762,
+            "error_rate_pct": 95.238,
+            "timeouts": 20,
+            "timeout_rate_pct": 95.238,
+            "duration_s": 14.966,
+            "throughput_rps": 1.4,
+            "successful_rps": 0.07,
+            "latency_ms": {
+              "min": 3254.743,
+              "avg": 11398.509,
+              "median": 11814.538,
+              "p90": 12379.3,
+              "p95": 12465.348,
+              "p99": 12514.109,
+              "max": 12526.3
+            }
+          },
+          "GET /health": {
+            "requests_total": 22,
+            "requests_ok": 22,
+            "requests_failed": 0,
+            "success_rate_pct": 100.0,
+            "error_rate_pct": 0.0,
+            "timeouts": 0,
+            "timeout_rate_pct": 0.0,
+            "duration_s": 14.966,
+            "throughput_rps": 1.47,
+            "successful_rps": 1.47,
+            "latency_ms": {
+              "min": 419.033,
+              "avg": 1861.066,
+              "median": 2001.073,
+              "p90": 2441.174,
+              "p95": 2544.101,
+              "p99": 2601.041,
+              "max": 2614.842
+            }
+          },
+          "POST /api/v1/analyze/preview": {
+            "requests_total": 22,
+            "requests_ok": 2,
+            "requests_failed": 20,
+            "success_rate_pct": 9.091,
+            "error_rate_pct": 90.909,
+            "timeouts": 20,
+            "timeout_rate_pct": 90.909,
+            "duration_s": 14.966,
+            "throughput_rps": 1.47,
+            "successful_rps": 0.13,
+            "latency_ms": {
+              "min": 3447.084,
+              "avg": 11299.926,
+              "median": 12060.388,
+              "p90": 12725.96,
+              "p95": 12816.816,
+              "p99": 12965.519,
+              "max": 13003.838
+            }
+          },
+          "POST /api/v1/conversations": {
+            "requests_total": 21,
+            "requests_ok": 0,
+            "requests_failed": 21,
+            "success_rate_pct": 0.0,
+            "error_rate_pct": 100.0,
+            "timeouts": 21,
+            "timeout_rate_pct": 100.0,
+            "duration_s": 14.966,
+            "throughput_rps": 1.4,
+            "successful_rps": 0.0,
+            "latency_ms": {
+              "min": 11123.541,
+              "avg": 12241.655,
+              "median": 12286.58,
+              "p90": 12902.897,
+              "p95": 12991.308,
+              "p99": 13097.489,
+              "max": 13124.034
+            }
+          },
+          "POST /api/v1/conversations/{id}/analyze": {
+            "requests_total": 21,
+            "requests_ok": 0,
+            "requests_failed": 21,
+            "success_rate_pct": 0.0,
+            "error_rate_pct": 100.0,
+            "timeouts": 21,
+            "timeout_rate_pct": 100.0,
+            "duration_s": 14.966,
+            "throughput_rps": 1.4,
+            "successful_rps": 0.0,
+            "latency_ms": {
+              "min": 10655.097,
+              "avg": 11859.92,
+              "median": 11916.393,
+              "p90": 12468.079,
+              "p95": 12528.691,
+              "p99": 12633.921,
+              "max": 12660.229
+            }
+          }
+        },
+        "timeline_500ms": [
+          {
+            "window_s": "3.0-3.5",
+            "count": 7,
+            "avg_ms": 2395.38,
+            "p95_ms": 2595.126
+          },
+          {
+            "window_s": "3.5-4.0",
+            "count": 16,
+            "avg_ms": 1934.54,
+            "p95_ms": 3094.188
+          },
+          {
+            "window_s": "4.0-4.5",
+            "count": 19,
+            "avg_ms": 2699.05,
+            "p95_ms": 3463.464
+          },
+          {
+            "window_s": "4.5-5.0",
+            "count": 2,
+            "avg_ms": 1109.09,
+            "p95_ms": 1176.991
+          },
+          {
+            "window_s": "13.0-13.5",
+            "count": 11,
+            "avg_ms": 12543.04,
+            "p95_ms": 12673.183
+          },
+          {
+            "window_s": "13.5-14.0",
+            "count": 91,
+            "avg_ms": 12096.52,
+            "p95_ms": 12817.019
+          },
+          {
+            "window_s": "14.0-14.5",
+            "count": 16,
+            "avg_ms": 11159.78,
+            "p95_ms": 12145.259
+          },
+          {
+            "window_s": "14.5-15.0",
+            "count": 11,
+            "avg_ms": 11095.1,
+            "p95_ms": 11351.665
+          }
+        ]
+      }
+    ],
+    "stop_reason": "stopped at concurrency=150: error_rate_pct=74.566 >= 10.0",
+    "recovery": {
+      "requests_total": 3,
+      "requests_ok": 1,
+      "requests_failed": 2,
+      "success_rate_pct": 33.333,
+      "error_rate_pct": 66.667,
+      "timeouts": 2,
+      "timeout_rate_pct": 66.667,
+      "duration_s": 10.508,
+      "throughput_rps": 0.29,
+      "successful_rps": 0.1,
+      "latency_ms": {
+        "min": 48.534,
+        "avg": 6706.793,
+        "median": 10020.278,
+        "p90": 10045.31,
+        "p95": 10048.439,
+        "p99": 10050.942,
+        "max": 10051.568
+      },
+      "concurrency": 2,
+      "status_distribution": {
+        "200": 1,
+        "TIMEOUT": 2
+      },
+      "errors": {
+        "ReadTimeout": 2
+      },
+      "resources": {
+        "samples": 39,
+        "process_cpu_percent_avg": 0.27,
+        "process_cpu_percent_peak": 5.8,
+        "process_memory_mb_avg": 240.81,
+        "process_memory_mb_peak": 241.36,
+        "system_cpu_percent_avg": 30.95,
+        "system_cpu_percent_peak": 99.3,
+        "system_available_ram_mb_min": 465.2,
+        "db_size_mb_end": 6.451,
+        "open_db_file_handles_peak": 0
+      },
+      "by_endpoint": {
+        "GET /api/v1/conversations": {
+          "requests_total": 1,
+          "requests_ok": 0,
+          "requests_failed": 1,
+          "success_rate_pct": 0.0,
+          "error_rate_pct": 100.0,
+          "timeouts": 1,
+          "timeout_rate_pct": 100.0,
+          "duration_s": 10.508,
+          "throughput_rps": 0.1,
+          "successful_rps": 0.0,
+          "latency_ms": {
+            "min": 10020.278,
+            "avg": 10020.278,
+            "median": 10020.278,
+            "p90": 10020.278,
+            "p95": 10020.278,
+            "p99": 10020.278,
+            "max": 10020.278
+          }
+        },
+        "GET /api/v1/dashboard/overview": {
+          "requests_total": 1,
+          "requests_ok": 0,
+          "requests_failed": 1,
+          "success_rate_pct": 0.0,
+          "error_rate_pct": 100.0,
+          "timeouts": 1,
+          "timeout_rate_pct": 100.0,
+          "duration_s": 10.508,
+          "throughput_rps": 0.1,
+          "successful_rps": 0.0,
+          "latency_ms": {
+            "min": 10051.568,
+            "avg": 10051.568,
+            "median": 10051.568,
+            "p90": 10051.568,
+            "p95": 10051.568,
+            "p99": 10051.568,
+            "max": 10051.568
+          }
+        },
+        "GET /health": {
+          "requests_total": 1,
+          "requests_ok": 1,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 10.508,
+          "throughput_rps": 0.1,
+          "successful_rps": 0.1,
+          "latency_ms": {
+            "min": 48.534,
+            "avg": 48.534,
+            "median": 48.534,
+            "p90": 48.534,
+            "p95": 48.534,
+            "p99": 48.534,
+            "max": 48.534
+          }
+        }
+      },
+      "timeline_500ms": [
+        {
+          "window_s": "0.0-0.5",
+          "count": 1,
+          "avg_ms": 48.53,
+          "p95_ms": 48.534
+        },
+        {
+          "window_s": "10.0-10.5",
+          "count": 1,
+          "avg_ms": 10051.57,
+          "p95_ms": 10051.568
+        },
+        {
+          "window_s": "10.5-11.0",
+          "count": 1,
+          "avg_ms": 10020.28,
+          "p95_ms": 10020.278
+        }
+      ]
+    },
+    "db_integrity": "ok",
+    "db_health_after": {
+      "ok": true,
+      "latency_ms": 33.93,
+      "dialect": "sqlite"
+    },
+    "db_files_after": {
+      "db_size_bytes": 6764328,
+      "db_size_mb": 6.451,
+      "open_db_file_handles": 0
+    }
+  },
+  "spike_test": {
+    "baseline": {
+      "requests_total": 99,
+      "requests_ok": 99,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 4.025,
+      "throughput_rps": 24.6,
+      "successful_rps": 24.6,
+      "latency_ms": {
+        "min": 23.608,
+        "avg": 60.954,
+        "median": 45.505,
+        "p90": 122.027,
+        "p95": 136.329,
+        "p99": 147.647,
+        "max": 149.677
+      },
+      "concurrency": 2,
+      "status_distribution": {
+        "200": 87,
+        "201": 12
+      },
+      "errors": {},
+      "resources": {
+        "samples": 16,
+        "process_cpu_percent_avg": 63.89,
+        "process_cpu_percent_peak": 93.6,
+        "process_memory_mb_avg": 237.3,
+        "process_memory_mb_peak": 243.4,
+        "system_cpu_percent_avg": 61.69,
+        "system_cpu_percent_peak": 97.8,
+        "system_available_ram_mb_min": 360.2,
+        "db_size_mb_end": 6.65,
+        "open_db_file_handles_peak": 0
+      },
+      "by_endpoint": {
+        "GET /api/v1/alerts": {
+          "requests_total": 12,
+          "requests_ok": 12,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 4.025,
+          "throughput_rps": 2.98,
+          "successful_rps": 2.98,
+          "latency_ms": {
+            "min": 32.785,
+            "avg": 43.776,
+            "median": 42.116,
+            "p90": 53.99,
+            "p95": 54.412,
+            "p99": 54.546,
+            "max": 54.579
+          }
+        },
+        "GET /api/v1/conversations": {
+          "requests_total": 13,
+          "requests_ok": 13,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 4.025,
+          "throughput_rps": 3.23,
+          "successful_rps": 3.23,
+          "latency_ms": {
+            "min": 28.031,
+            "avg": 42.499,
+            "median": 43.949,
+            "p90": 49.768,
+            "p95": 51.657,
+            "p99": 53.355,
+            "max": 53.78
+          }
+        },
+        "GET /api/v1/dashboard/overview": {
+          "requests_total": 13,
+          "requests_ok": 13,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 4.025,
+          "throughput_rps": 3.23,
+          "successful_rps": 3.23,
+          "latency_ms": {
+            "min": 29.427,
+            "avg": 45.579,
+            "median": 44.338,
+            "p90": 49.665,
+            "p95": 62.213,
+            "p99": 76.614,
+            "max": 80.214
+          }
+        },
+        "GET /api/v1/invariants": {
+          "requests_total": 12,
+          "requests_ok": 12,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 4.025,
+          "throughput_rps": 2.98,
+          "successful_rps": 2.98,
+          "latency_ms": {
+            "min": 23.608,
+            "avg": 39.004,
+            "median": 36.266,
+            "p90": 56.591,
+            "p95": 58.665,
+            "p99": 59.551,
+            "max": 59.773
+          }
+        },
+        "GET /health": {
+          "requests_total": 13,
+          "requests_ok": 13,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 4.025,
+          "throughput_rps": 3.23,
+          "successful_rps": 3.23,
+          "latency_ms": {
+            "min": 25.353,
+            "avg": 40.943,
+            "median": 41.707,
+            "p90": 51.333,
+            "p95": 59.359,
+            "p99": 67.422,
+            "max": 69.437
+          }
+        },
+        "POST /api/v1/analyze/preview": {
+          "requests_total": 12,
+          "requests_ok": 12,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 4.025,
+          "throughput_rps": 2.98,
+          "successful_rps": 2.98,
+          "latency_ms": {
+            "min": 33.188,
+            "avg": 45.282,
+            "median": 42.74,
+            "p90": 54.714,
+            "p95": 55.732,
+            "p99": 56.617,
+            "max": 56.838
+          }
+        },
+        "POST /api/v1/conversations": {
+          "requests_total": 12,
+          "requests_ok": 12,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 4.025,
+          "throughput_rps": 2.98,
+          "successful_rps": 2.98,
+          "latency_ms": {
+            "min": 84.307,
+            "avg": 108.527,
+            "median": 102.582,
+            "p90": 134.724,
+            "p95": 141.263,
+            "p99": 146.337,
+            "max": 147.606
+          }
+        },
+        "POST /api/v1/conversations/{id}/analyze": {
+          "requests_total": 12,
+          "requests_ok": 12,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 4.025,
+          "throughput_rps": 2.98,
+          "successful_rps": 2.98,
+          "latency_ms": {
+            "min": 90.378,
+            "avg": 126.504,
+            "median": 128.216,
+            "p90": 146.452,
+            "p95": 147.939,
+            "p99": 149.33,
+            "max": 149.677
+          }
+        }
+      },
+      "timeline_500ms": [
+        {
+          "window_s": "1.0-1.5",
+          "count": 13,
+          "avg_ms": 69.41,
+          "p95_ms": 137.092
+        },
+        {
+          "window_s": "1.5-2.0",
+          "count": 14,
+          "avg_ms": 72.98,
+          "p95_ms": 146.898
+        },
+        {
+          "window_s": "2.0-2.5",
+          "count": 17,
+          "avg_ms": 60.88,
+          "p95_ms": 127.231
+        },
+        {
+          "window_s": "2.5-3.0",
+          "count": 17,
+          "avg_ms": 53.08,
+          "p95_ms": 116.359
+        },
+        {
+          "window_s": "3.0-3.5",
+          "count": 18,
+          "avg_ms": 56.23,
+          "p95_ms": 100.674
+        },
+        {
+          "window_s": "3.5-4.0",
+          "count": 18,
+          "avg_ms": 60.54,
+          "p95_ms": 130.624
+        },
+        {
+          "window_s": "4.0-4.5",
+          "count": 2,
+          "avg_ms": 35.54,
+          "p95_ms": 42.306
+        }
+      ]
+    },
+    "spike_25": {
+      "requests_total": 82,
+      "requests_ok": 82,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 5.252,
+      "throughput_rps": 15.61,
+      "successful_rps": 15.61,
+      "latency_ms": {
+        "min": 214.233,
+        "avg": 1128.906,
+        "median": 855.376,
+        "p90": 2424.088,
+        "p95": 2880.032,
+        "p99": 3060.16,
+        "max": 3520.809
+      },
+      "concurrency": 25,
+      "status_distribution": {
+        "200": 72,
+        "201": 10
+      },
+      "errors": {},
+      "resources": {
+        "samples": 20,
+        "process_cpu_percent_avg": 42.77,
+        "process_cpu_percent_peak": 148.4,
+        "process_memory_mb_avg": 239.02,
+        "process_memory_mb_peak": 240.14,
+        "system_cpu_percent_avg": 56.86,
+        "system_cpu_percent_peak": 91.4,
+        "system_available_ram_mb_min": 346.1,
+        "db_size_mb_end": 7.152,
+        "open_db_file_handles_peak": 0
+      },
+      "by_endpoint": {
+        "GET /api/v1/alerts": {
+          "requests_total": 10,
+          "requests_ok": 10,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.252,
+          "throughput_rps": 1.9,
+          "successful_rps": 1.9,
+          "latency_ms": {
+            "min": 417.437,
+            "avg": 1040.973,
+            "median": 866.123,
+            "p90": 1742.33,
+            "p95": 1794.761,
+            "p99": 1836.707,
+            "max": 1847.193
+          }
+        },
+        "GET /api/v1/conversations": {
+          "requests_total": 10,
+          "requests_ok": 10,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.252,
+          "throughput_rps": 1.9,
+          "successful_rps": 1.9,
+          "latency_ms": {
+            "min": 440.418,
+            "avg": 1429.188,
+            "median": 1099.033,
+            "p90": 2484.946,
+            "p95": 2696.196,
+            "p99": 2865.196,
+            "max": 2907.446
+          }
+        },
+        "GET /api/v1/dashboard/overview": {
+          "requests_total": 11,
+          "requests_ok": 11,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.252,
+          "throughput_rps": 2.09,
+          "successful_rps": 2.09,
+          "latency_ms": {
+            "min": 376.408,
+            "avg": 760.804,
+            "median": 579.141,
+            "p90": 1057.007,
+            "p95": 1677.937,
+            "p99": 2174.68,
+            "max": 2298.866
+          }
+        },
+        "GET /api/v1/invariants": {
+          "requests_total": 10,
+          "requests_ok": 10,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.252,
+          "throughput_rps": 1.9,
+          "successful_rps": 1.9,
+          "latency_ms": {
+            "min": 362.539,
+            "avg": 1008.259,
+            "median": 536.082,
+            "p90": 2893.709,
+            "p95": 2922.908,
+            "p99": 2946.267,
+            "max": 2952.107
+          }
+        },
+        "GET /health": {
+          "requests_total": 11,
+          "requests_ok": 11,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.252,
+          "throughput_rps": 2.09,
+          "successful_rps": 2.09,
+          "latency_ms": {
+            "min": 214.233,
+            "avg": 747.08,
+            "median": 522.285,
+            "p90": 1647.306,
+            "p95": 1803.224,
+            "p99": 1927.958,
+            "max": 1959.142
+          }
+        },
+        "POST /api/v1/analyze/preview": {
+          "requests_total": 10,
+          "requests_ok": 10,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.252,
+          "throughput_rps": 1.9,
+          "successful_rps": 1.9,
+          "latency_ms": {
+            "min": 242.272,
+            "avg": 986.211,
+            "median": 711.148,
+            "p90": 1753.212,
+            "p95": 1817.592,
+            "p99": 1869.096,
+            "max": 1881.972
+          }
+        },
+        "POST /api/v1/conversations": {
+          "requests_total": 10,
+          "requests_ok": 10,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.252,
+          "throughput_rps": 1.9,
+          "successful_rps": 1.9,
+          "latency_ms": {
+            "min": 650.951,
+            "avg": 1475.045,
+            "median": 1196.07,
+            "p90": 2818.023,
+            "p95": 2826.532,
+            "p99": 2833.339,
+            "max": 2835.041
+          }
+        },
+        "POST /api/v1/conversations/{id}/analyze": {
+          "requests_total": 10,
+          "requests_ok": 10,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.252,
+          "throughput_rps": 1.9,
+          "successful_rps": 1.9,
+          "latency_ms": {
+            "min": 564.248,
+            "avg": 1658.682,
+            "median": 1467.9,
+            "p90": 2946.241,
+            "p95": 3233.525,
+            "p99": 3463.352,
+            "max": 3520.809
+          }
+        }
+      },
+      "timeline_500ms": [
+        {
+          "window_s": "1.0-1.5",
+          "count": 5,
+          "avg_ms": 395.67,
+          "p95_ms": 523.276
+        },
+        {
+          "window_s": "1.5-2.0",
+          "count": 19,
+          "avg_ms": 622.45,
+          "p95_ms": 1013.449
+        },
+        {
+          "window_s": "2.0-2.5",
+          "count": 14,
+          "avg_ms": 839.45,
+          "p95_ms": 1468.49
+        },
+        {
+          "window_s": "2.5-3.0",
+          "count": 5,
+          "avg_ms": 724.66,
+          "p95_ms": 1320.955
+        },
+        {
+          "window_s": "3.0-3.5",
+          "count": 7,
+          "avg_ms": 923.06,
+          "p95_ms": 1515.867
+        },
+        {
+          "window_s": "3.5-4.0",
+          "count": 7,
+          "avg_ms": 1252.8,
+          "p95_ms": 1871.538
+        },
+        {
+          "window_s": "4.0-4.5",
+          "count": 8,
+          "avg_ms": 1377.91,
+          "p95_ms": 2246.651
+        },
+        {
+          "window_s": "4.5-5.0",
+          "count": 10,
+          "avg_ms": 2058.61,
+          "p95_ms": 2898.344
+        },
+        {
+          "window_s": "5.0-5.5",
+          "count": 7,
+          "avg_ms": 2364.18,
+          "p95_ms": 3350.198
+        }
+      ]
+    },
+    "spike_50": {
+      "requests_total": 111,
+      "requests_ok": 111,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 6.294,
+      "throughput_rps": 17.63,
+      "successful_rps": 17.63,
+      "latency_ms": {
+        "min": 186.204,
+        "avg": 1792.956,
+        "median": 1626.033,
+        "p90": 2938.95,
+        "p95": 3156.511,
+        "p99": 3710.029,
+        "max": 3729.318
+      },
+      "concurrency": 50,
+      "status_distribution": {
+        "200": 97,
+        "201": 14
+      },
+      "errors": {},
+      "resources": {
+        "samples": 24,
+        "process_cpu_percent_avg": 54.64,
+        "process_cpu_percent_peak": 210.8,
+        "process_memory_mb_avg": 236.23,
+        "process_memory_mb_peak": 240.65,
+        "system_cpu_percent_avg": 49.19,
+        "system_cpu_percent_peak": 85.4,
+        "system_available_ram_mb_min": 347.6,
+        "db_size_mb_end": 7.39,
+        "open_db_file_handles_peak": 0
+      },
+      "by_endpoint": {
+        "GET /api/v1/alerts": {
+          "requests_total": 14,
+          "requests_ok": 14,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 6.294,
+          "throughput_rps": 2.22,
+          "successful_rps": 2.22,
+          "latency_ms": {
+            "min": 1059.624,
+            "avg": 1770.639,
+            "median": 1683.101,
+            "p90": 2312.556,
+            "p95": 2880.772,
+            "p99": 3546.739,
+            "max": 3713.23
+          }
+        },
+        "GET /api/v1/conversations": {
+          "requests_total": 14,
+          "requests_ok": 14,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 6.294,
+          "throughput_rps": 2.22,
+          "successful_rps": 2.22,
+          "latency_ms": {
+            "min": 1131.114,
+            "avg": 1853.9,
+            "median": 1672.686,
+            "p90": 2901.192,
+            "p95": 3033.908,
+            "p99": 3107.981,
+            "max": 3126.499
+          }
+        },
+        "GET /api/v1/dashboard/overview": {
+          "requests_total": 14,
+          "requests_ok": 14,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 6.294,
+          "throughput_rps": 2.22,
+          "successful_rps": 2.22,
+          "latency_ms": {
+            "min": 898.413,
+            "avg": 1893.387,
+            "median": 1534.72,
+            "p90": 3039.525,
+            "p95": 3313.252,
+            "p99": 3646.105,
+            "max": 3729.318
+          }
+        },
+        "GET /api/v1/invariants": {
+          "requests_total": 13,
+          "requests_ok": 13,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 6.294,
+          "throughput_rps": 2.07,
+          "successful_rps": 2.07,
+          "latency_ms": {
+            "min": 942.842,
+            "avg": 1556.222,
+            "median": 1384.444,
+            "p90": 2164.01,
+            "p95": 2515.924,
+            "p99": 2841.569,
+            "max": 2922.98
+          }
+        },
+        "GET /health": {
+          "requests_total": 14,
+          "requests_ok": 14,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 6.294,
+          "throughput_rps": 2.22,
+          "successful_rps": 2.22,
+          "latency_ms": {
+            "min": 186.204,
+            "avg": 1206.672,
+            "median": 1014.698,
+            "p90": 2153.038,
+            "p95": 2321.208,
+            "p99": 2457.034,
+            "max": 2490.99
+          }
+        },
+        "POST /api/v1/analyze/preview": {
+          "requests_total": 14,
+          "requests_ok": 14,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 6.294,
+          "throughput_rps": 2.22,
+          "successful_rps": 2.22,
+          "latency_ms": {
+            "min": 837.231,
+            "avg": 1458.13,
+            "median": 1280.7,
+            "p90": 2100.679,
+            "p95": 2650.848,
+            "p99": 3222.271,
+            "max": 3365.127
+          }
+        },
+        "POST /api/v1/conversations": {
+          "requests_total": 14,
+          "requests_ok": 14,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 6.294,
+          "throughput_rps": 2.22,
+          "successful_rps": 2.22,
+          "latency_ms": {
+            "min": 1326.248,
+            "avg": 2485.072,
+            "median": 2398.254,
+            "p90": 3279.554,
+            "p95": 3446.05,
+            "p99": 3634.18,
+            "max": 3681.212
+          }
+        },
+        "POST /api/v1/conversations/{id}/analyze": {
+          "requests_total": 14,
+          "requests_ok": 14,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 6.294,
+          "throughput_rps": 2.22,
+          "successful_rps": 2.22,
+          "latency_ms": {
+            "min": 1166.766,
+            "avg": 2102.718,
+            "median": 2226.158,
+            "p90": 2922.95,
+            "p95": 2934.42,
+            "p99": 2938.044,
+            "max": 2938.95
+          }
+        }
+      },
+      "timeline_500ms": [
+        {
+          "window_s": "2.0-2.5",
+          "count": 14,
+          "avg_ms": 936.69,
+          "p95_ms": 1355.592
+        },
+        {
+          "window_s": "2.5-3.0",
+          "count": 17,
+          "avg_ms": 1404.04,
+          "p95_ms": 1725.757
+        },
+        {
+          "window_s": "3.0-3.5",
+          "count": 17,
+          "avg_ms": 1535.73,
+          "p95_ms": 2017.412
+        },
+        {
+          "window_s": "3.5-4.0",
+          "count": 13,
+          "avg_ms": 1936.13,
+          "p95_ms": 2724.758
+        },
+        {
+          "window_s": "4.0-4.5",
+          "count": 11,
+          "avg_ms": 1909.61,
+          "p95_ms": 3078.845
+        },
+        {
+          "window_s": "4.5-5.0",
+          "count": 7,
+          "avg_ms": 1518.16,
+          "p95_ms": 2025.892
+        },
+        {
+          "window_s": "5.0-5.5",
+          "count": 9,
+          "avg_ms": 1831.53,
+          "p95_ms": 2434.25
+        },
+        {
+          "window_s": "5.5-6.0",
+          "count": 12,
+          "avg_ms": 2332.46,
+          "p95_ms": 2950.79
+        },
+        {
+          "window_s": "6.0-6.5",
+          "count": 11,
+          "avg_ms": 3150.24,
+          "p95_ms": 3721.274
+        }
+      ]
+    },
+    "recovery": {
+      "requests_total": 167,
+      "requests_ok": 167,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 5.093,
+      "throughput_rps": 32.79,
+      "successful_rps": 32.79,
+      "latency_ms": {
+        "min": 16.476,
+        "avg": 53.372,
+        "median": 43.355,
+        "p90": 107.69,
+        "p95": 119.419,
+        "p99": 140.685,
+        "max": 157.09
+      },
+      "concurrency": 2,
+      "status_distribution": {
+        "200": 146,
+        "201": 21
+      },
+      "errors": {},
+      "resources": {
+        "samples": 20,
+        "process_cpu_percent_avg": 73.51,
+        "process_cpu_percent_peak": 105.3,
+        "process_memory_mb_avg": 217.86,
+        "process_memory_mb_peak": 226.51,
+        "system_cpu_percent_avg": 33.33,
+        "system_cpu_percent_peak": 57.6,
+        "system_available_ram_mb_min": 437.5,
+        "db_size_mb_end": 7.734,
+        "open_db_file_handles_peak": 0
+      },
+      "by_endpoint": {
+        "GET /api/v1/alerts": {
+          "requests_total": 21,
+          "requests_ok": 21,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.093,
+          "throughput_rps": 4.12,
+          "successful_rps": 4.12,
+          "latency_ms": {
+            "min": 23.26,
+            "avg": 38.427,
+            "median": 39.336,
+            "p90": 47.01,
+            "p95": 48.348,
+            "p99": 48.647,
+            "max": 48.722
+          }
+        },
+        "GET /api/v1/conversations": {
+          "requests_total": 21,
+          "requests_ok": 21,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.093,
+          "throughput_rps": 4.12,
+          "successful_rps": 4.12,
+          "latency_ms": {
+            "min": 20.87,
+            "avg": 36.969,
+            "median": 38.179,
+            "p90": 47.898,
+            "p95": 48.464,
+            "p99": 49.749,
+            "max": 50.07
+          }
+        },
+        "GET /api/v1/dashboard/overview": {
+          "requests_total": 21,
+          "requests_ok": 21,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.093,
+          "throughput_rps": 4.12,
+          "successful_rps": 4.12,
+          "latency_ms": {
+            "min": 20.535,
+            "avg": 36.306,
+            "median": 32.7,
+            "p90": 47.353,
+            "p95": 47.797,
+            "p99": 62.908,
+            "max": 66.686
+          }
+        },
+        "GET /api/v1/invariants": {
+          "requests_total": 20,
+          "requests_ok": 20,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.093,
+          "throughput_rps": 3.93,
+          "successful_rps": 3.93,
+          "latency_ms": {
+            "min": 23.533,
+            "avg": 34.886,
+            "median": 32.243,
+            "p90": 45.154,
+            "p95": 46.171,
+            "p99": 56.963,
+            "max": 59.661
+          }
+        },
+        "GET /health": {
+          "requests_total": 21,
+          "requests_ok": 21,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.093,
+          "throughput_rps": 4.12,
+          "successful_rps": 4.12,
+          "latency_ms": {
+            "min": 16.476,
+            "avg": 32.351,
+            "median": 30.917,
+            "p90": 46.143,
+            "p95": 46.918,
+            "p99": 53.978,
+            "max": 55.743
+          }
+        },
+        "POST /api/v1/analyze/preview": {
+          "requests_total": 21,
+          "requests_ok": 21,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.093,
+          "throughput_rps": 4.12,
+          "successful_rps": 4.12,
+          "latency_ms": {
+            "min": 23.877,
+            "avg": 41.91,
+            "median": 45.567,
+            "p90": 49.247,
+            "p95": 49.906,
+            "p99": 51.031,
+            "max": 51.313
+          }
+        },
+        "POST /api/v1/conversations": {
+          "requests_total": 21,
+          "requests_ok": 21,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.093,
+          "throughput_rps": 4.12,
+          "successful_rps": 4.12,
+          "latency_ms": {
+            "min": 58.994,
+            "avg": 92.575,
+            "median": 88.022,
+            "p90": 119.62,
+            "p95": 122.038,
+            "p99": 134.821,
+            "max": 138.017
+          }
+        },
+        "POST /api/v1/conversations/{id}/analyze": {
+          "requests_total": 21,
+          "requests_ok": 21,
+          "requests_failed": 0,
+          "success_rate_pct": 100.0,
+          "error_rate_pct": 0.0,
+          "timeouts": 0,
+          "timeout_rate_pct": 0.0,
+          "duration_s": 5.093,
+          "throughput_rps": 4.12,
+          "successful_rps": 4.12,
+          "latency_ms": {
+            "min": 70.85,
+            "avg": 112.67,
+            "median": 112.213,
+            "p90": 133.448,
+            "p95": 145.864,
+            "p99": 154.845,
+            "max": 157.09
+          }
+        }
+      },
+      "timeline_500ms": [
+        {
+          "window_s": "0.5-1.0",
+          "count": 14,
+          "avg_ms": 51.45,
+          "p95_ms": 96.068
+        },
+        {
+          "window_s": "1.0-1.5",
+          "count": 21,
+          "avg_ms": 49.04,
+          "p95_ms": 107.542
+        },
+        {
+          "window_s": "1.5-2.0",
+          "count": 18,
+          "avg_ms": 49.31,
+          "p95_ms": 116.924
+        },
+        {
+          "window_s": "2.0-2.5",
+          "count": 17,
+          "avg_ms": 60.92,
+          "p95_ms": 118.502
+        },
+        {
+          "window_s": "2.5-3.0",
+          "count": 17,
+          "avg_ms": 55.76,
+          "p95_ms": 126.803
+        },
+        {
+          "window_s": "3.0-3.5",
+          "count": 19,
+          "avg_ms": 58.97,
+          "p95_ms": 139.924
+        },
+        {
+          "window_s": "3.5-4.0",
+          "count": 20,
+          "avg_ms": 48.35,
+          "p95_ms": 95.797
+        },
+        {
+          "window_s": "4.0-4.5",
+          "count": 20,
+          "avg_ms": 51.36,
+          "p95_ms": 101.777
+        },
+        {
+          "window_s": "4.5-5.0",
+          "count": 19,
+          "avg_ms": 50.13,
+          "p95_ms": 114.594
+        },
+        {
+          "window_s": "5.0-5.5",
+          "count": 2,
+          "avg_ms": 112.36,
+          "p95_ms": 125.053
+        }
+      ]
+    },
+    "recovery_time_to_baseline_p95_s": 0.0,
+    "operational_after_spike": true,
+    "db_integrity": "ok",
+    "db_health_after": {
+      "ok": true,
+      "latency_ms": 0.34,
+      "dialect": "sqlite"
+    },
+    "db_files_after": {
+      "db_size_bytes": 8109400,
+      "db_size_mb": 7.734,
+      "open_db_file_handles": 0
+    }
+  },
+  "component_benchmarks": {
+    "deterministic_rules": {
+      "requests_total": 200,
+      "requests_ok": 200,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 0.207,
+      "throughput_rps": 968.28,
+      "successful_rps": 968.28,
+      "latency_ms": {
+        "min": 0.404,
+        "avg": 1.029,
+        "median": 0.772,
+        "p90": 1.579,
+        "p95": 2.33,
+        "p99": 4.399,
+        "max": 6.493
+      },
+      "category": "cpu_local"
+    },
+    "ml_classification": {
+      "requests_total": 200,
+      "requests_ok": 200,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 1.642,
+      "throughput_rps": 121.81,
+      "successful_rps": 121.81,
+      "latency_ms": {
+        "min": 4.505,
+        "avg": 8.201,
+        "median": 8.236,
+        "p90": 10.145,
+        "p95": 10.679,
+        "p99": 11.786,
+        "max": 12.386
+      },
+      "model_load_ms": 8196.46,
+      "available": true,
+      "utterance_vocab_sample": 194,
+      "category": "cpu_local"
+    },
+    "risk_scoring": {
+      "requests_total": 200,
+      "requests_ok": 200,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 0.001,
+      "throughput_rps": 136100.71,
+      "successful_rps": 136100.71,
+      "latency_ms": {
+        "min": 0.001,
+        "avg": 0.007,
+        "median": 0.003,
+        "p90": 0.016,
+        "p95": 0.019,
+        "p99": 0.026,
+        "max": 0.069
+      },
+      "category": "cpu_local"
+    },
+    "invariant_verification": {
+      "requests_total": 200,
+      "requests_ok": 200,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 0.004,
+      "throughput_rps": 51877.98,
+      "successful_rps": 51877.98,
+      "latency_ms": {
+        "min": 0.004,
+        "avg": 0.018,
+        "median": 0.018,
+        "p90": 0.027,
+        "p95": 0.031,
+        "p99": 0.045,
+        "max": 0.079
+      },
+      "category": "cpu_local"
+    },
+    "hybrid_engine": {
+      "requests_total": 200,
+      "requests_ok": 200,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 1.793,
+      "throughput_rps": 111.52,
+      "successful_rps": 111.52,
+      "latency_ms": {
+        "min": 4.942,
+        "avg": 8.963,
+        "median": 8.767,
+        "p90": 11.29,
+        "p95": 12.631,
+        "p99": 14.339,
+        "max": 14.93
+      },
+      "category": "cpu_local"
+    },
+    "db_read_write": {
+      "requests_total": 100,
+      "requests_ok": 100,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 2.057,
+      "throughput_rps": 48.62,
+      "successful_rps": 48.62,
+      "latency_ms": {
+        "min": 11.907,
+        "avg": 20.499,
+        "median": 19.172,
+        "p90": 27.164,
+        "p95": 33.969,
+        "p99": 37.186,
+        "max": 48.884
+      },
+      "category": "db_local",
+      "db_integrity": "ok"
+    },
+    "complete_pipeline": {
+      "requests_total": 50,
+      "requests_ok": 50,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 3.627,
+      "throughput_rps": 13.78,
+      "successful_rps": 13.78,
+      "latency_ms": {
+        "min": 40.345,
+        "avg": 72.484,
+        "median": 67.96,
+        "p90": 89.767,
+        "p95": 121.554,
+        "p99": 148.56,
+        "max": 149.907
+      },
+      "category": "cpu_db_local"
+    },
+    "audio_transcription": {
+      "requests_total": 3,
+      "requests_ok": 3,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 1.768,
+      "throughput_rps": 1.7,
+      "successful_rps": 1.7,
+      "latency_ms": {
+        "min": 539.825,
+        "avg": 589.151,
+        "median": 586.213,
+        "p90": 630.375,
+        "p95": 635.896,
+        "p99": 640.312,
+        "max": 641.416
+      },
+      "clip_duration_s": 2.5,
+      "ffmpeg_preprocess_ms": 507.26,
+      "cold_start_with_model_load_ms": 4070.38,
+      "segments_detected": 0,
+      "model": "tiny",
+      "category": "audio_cpu_local"
+    },
+    "speaker_diarization": {
+      "requests_total": 3,
+      "requests_ok": 3,
+      "requests_failed": 0,
+      "success_rate_pct": 100.0,
+      "error_rate_pct": 0.0,
+      "timeouts": 0,
+      "timeout_rate_pct": 0.0,
+      "duration_s": 0.52,
+      "throughput_rps": 5.77,
+      "successful_rps": 5.77,
+      "latency_ms": {
+        "min": 157.004,
+        "avg": 173.409,
+        "median": 179.522,
+        "p90": 182.865,
+        "p95": 183.282,
+        "p99": 183.616,
+        "max": 183.7
+      },
+      "cold_start_with_model_load_ms": 967.87,
+      "backend": "sherpa-onnx",
+      "diarization_status": "COMPLETED",
+      "speakers_detected": 1,
+      "category": "audio_cpu_local"
+    }
+  }
+}

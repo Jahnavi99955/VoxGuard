@@ -1,0 +1,114 @@
+{
+  "trained_at": "2026-12-03T17:09:53.412953+00:00",
+  "dataset": "datasets/ml_training_utterances.csv",
+  "dataset_type": "SYNTHETIC (template generated) \u2014 not representative of production accuracy",
+  "n_train": 814,
+  "n_test": 272,
+  "seed": 42,
+  "per_class": {
+    "CREDENTIAL_REQUEST": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 59
+    },
+    "FINANCIAL_MISINFORMATION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 28
+    },
+    "POLICY_OVERRIDE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 28
+    },
+    "PRIVACY_BREACH": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 33
+    },
+    "SAFE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 91
+    },
+    "UNAUTHORIZED_COMMITMENT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 33
+    }
+  },
+  "macro": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "accuracy": 1.0,
+  "labels": [
+    "CREDENTIAL_REQUEST",
+    "FINANCIAL_MISINFORMATION",
+    "POLICY_OVERRIDE",
+    "PRIVACY_BREACH",
+    "SAFE",
+    "UNAUTHORIZED_COMMITMENT"
+  ],
+  "confusion_matrix": [
+    [
+      59,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      28,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      28,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      33,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      91,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      33
+    ]
+  ],
+  "environment": {
+    "python": "3.11.17",
+    "sklearn": "1.9.1"
+  }
+}

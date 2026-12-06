@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="380.0" y="28" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Latency vs Concurrency (Load & Stress)</text>
+<line x1="75" y1="335.0" x2="730" y2="335.0" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="339.0" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">0.0</text>
+<line x1="75" y1="263.8" x2="730" y2="263.8" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="267.8" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">3556.6</text>
+<line x1="75" y1="192.5" x2="730" y2="192.5" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="196.5" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">7113.2</text>
+<line x1="75" y1="121.2" x2="730" y2="121.2" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="125.2" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">10669.7</text>
+<line x1="75" y1="50.0" x2="730" y2="50.0" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="54.0" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">14226.3</text>
+<line x1="75.0" y1="50" x2="75.0" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="75.0" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">1</text>
+<line x1="92.6" y1="50" x2="92.6" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="92.6" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">5</text>
+<line x1="114.6" y1="50" x2="114.6" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="114.6" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">10</text>
+<line x1="180.5" y1="50" x2="180.5" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="180.5" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">25</text>
+<line x1="290.4" y1="50" x2="290.4" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="290.4" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">50</text>
+<line x1="400.3" y1="50" x2="400.3" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="400.3" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">75</text>
+<line x1="510.2" y1="50" x2="510.2" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="510.2" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">100</text>
+<line x1="620.1" y1="50" x2="620.1" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="620.1" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">125</text>
+<line x1="730.0" y1="50" x2="730.0" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="730.0" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">150</text>
+<line x1="75" y1="50" x2="75" y2="335" stroke="#475569" stroke-width="1.5"/>
+<line x1="75" y1="335" x2="730" y2="335" stroke="#475569" stroke-width="1.5"/>
+<text x="402.5" y="384" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Concurrent Users</text>
+<text x="20" y="192.5" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle" transform="rotate(-90 20 192.5)">Latency (ms)</text>
+<polyline fill="none" stroke="#38bdf8" stroke-width="2.5" points="75.0,334.6 92.6,332.9 114.6,329.0 180.5,317.0 290.4,300.3"/>
+<circle cx="75.0" cy="334.6" r="4" fill="#38bdf8"/>
+<circle cx="92.6" cy="332.9" r="4" fill="#38bdf8"/>
+<circle cx="114.6" cy="329.0" r="4" fill="#38bdf8"/>
+<circle cx="180.5" cy="317.0" r="4" fill="#38bdf8"/>
+<circle cx="290.4" cy="300.3" r="4" fill="#38bdf8"/>
+<rect x="85" y="32" width="12" height="12" fill="#38bdf8"/>
+<text x="102" y="42" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Load Mean (ms)</text>
+<polyline fill="none" stroke="#60a5fa" stroke-width="2.5" points="75.0,334.4 92.6,330.8 114.6,314.0 180.5,283.4 290.4,259.6"/>
+<circle cx="75.0" cy="334.4" r="4" fill="#60a5fa"/>
+<circle cx="92.6" cy="330.8" r="4" fill="#60a5fa"/>
+<circle cx="114.6" cy="314.0" r="4" fill="#60a5fa"/>
+<circle cx="180.5" cy="283.4" r="4" fill="#60a5fa"/>
+<circle cx="290.4" cy="259.6" r="4" fill="#60a5fa"/>
+<rect x="219" y="32" width="12" height="12" fill="#60a5fa"/>
+<text x="236" y="42" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Load P95 (ms)</text>
+<polyline fill="none" stroke="#f59e0b" stroke-width="2.5" points="114.6,323.8 180.5,313.4 290.4,299.2 400.3,282.9 510.2,279.6 620.1,266.4 730.0,145.0"/>
+<circle cx="114.6" cy="323.8" r="4" fill="#f59e0b"/>
+<circle cx="180.5" cy="313.4" r="4" fill="#f59e0b"/>
+<circle cx="290.4" cy="299.2" r="4" fill="#f59e0b"/>
+<circle cx="400.3" cy="282.9" r="4" fill="#f59e0b"/>
+<circle cx="510.2" cy="279.6" r="4" fill="#f59e0b"/>
+<circle cx="620.1" cy="266.4" r="4" fill="#f59e0b"/>
+<circle cx="730.0" cy="145.0" r="4" fill="#f59e0b"/>
+<rect x="346" y="32" width="12" height="12" fill="#f59e0b"/>
+<text x="363" y="42" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Stress Mean (ms)</text>
+<polyline fill="none" stroke="#ef4444" stroke-width="2.5" points="114.6,301.4 180.5,289.7 290.4,268.8 400.3,253.0 510.2,248.6 620.1,237.1 730.0,80.5"/>
+<circle cx="114.6" cy="301.4" r="4" fill="#ef4444"/>
+<circle cx="180.5" cy="289.7" r="4" fill="#ef4444"/>
+<circle cx="290.4" cy="268.8" r="4" fill="#ef4444"/>
+<circle cx="400.3" cy="253.0" r="4" fill="#ef4444"/>
+<circle cx="510.2" cy="248.6" r="4" fill="#ef4444"/>
+<circle cx="620.1" cy="237.1" r="4" fill="#ef4444"/>
+<circle cx="730.0" cy="80.5" r="4" fill="#ef4444"/>
+<rect x="494" y="32" width="12" height="12" fill="#ef4444"/>
+<text x="511" y="42" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Stress P95 (ms)</text>
+</svg>

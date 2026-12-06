@@ -1,0 +1,49 @@
+{
+  "suite_version": "1.1.0",
+  "notes": "Comprehensive reproducible single-machine performance, load, stress, spike, and component benchmark configuration for VoxGuard.",
+  "server": {
+    "host": "127.0.0.1",
+    "workers": 1,
+    "rate_limit_per_minute": 60000,
+    "seed_demo_data": true,
+    "startup_timeout_s": 90
+  },
+  "load_test": {
+    "concurrency_levels": [1, 5, 10, 25, 50],
+    "duration_s_per_stage": 5,
+    "request_timeout_s": 10.0,
+    "max_unique_audio_uploads_per_stage": 0
+  },
+  "stress_test": {
+    "concurrency_levels": [10, 25, 50, 75, 100, 125, 150],
+    "duration_s_per_stage": 4,
+    "recovery_concurrency": 2,
+    "recovery_duration_s": 4,
+    "request_timeout_s": 10.0,
+    "stop_thresholds": {
+      "max_error_rate_pct": 10.0,
+      "max_p95_ms": 5000.0,
+      "min_available_ram_mb": 200.0
+    }
+  },
+  "spike_test": {
+    "baseline_concurrency": 2,
+    "baseline_duration_s": 4,
+    "spike_concurrency": 25,
+    "spike_duration_s": 4,
+    "high_spike_concurrency": 50,
+    "high_spike_duration_s": 4,
+    "recovery_concurrency": 2,
+    "recovery_duration_s": 5,
+    "request_timeout_s": 10.0,
+    "max_unique_audio_uploads": 0
+  },
+  "component_benchmarks": {
+    "engine_warmup": 10,
+    "engine_iterations": 200,
+    "db_iterations": 100,
+    "pipeline_iterations": 50,
+    "audio_warmup_runs": 1,
+    "audio_measured_runs": 3
+  }
+}

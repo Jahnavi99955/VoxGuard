@@ -1,27 +1,91 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# ==========================================
+# NODE / NEXT.JS
+# ==========================================
 
-# dependencies
-/node_modules
+node_modules/
+.next/
+out/
+build/
+dist/
+.vercel/
 
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# debug
 npm-debug.log*
 yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
+pnpm-debug.log*
 
-# env files
-.env*
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
 
-# vercel
-.vercel
+.env
+.env.*
+!.env.example
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ==========================================
+# DATABASES / LOCAL DATA
+# ==========================================
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# ==========================================
+# AUDIO, MODELS & TEST REPORTS
+# ==========================================
+
+backend/data/audio/
+backend/data/models/
+*.wav
+*.mp3
+backend/tests/reports/
+
+# ==========================================
+# LOGS
+# ==========================================
+
+*.log
+logs/
+
+# ==========================================
+# GENERATED / TEMPORARY FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.backup
+*.swp
+*.swo
+tsconfig.tsbuildinfo
+
+# ==========================================
+# IDE
+# ==========================================
+
+.vscode/
+.idea/

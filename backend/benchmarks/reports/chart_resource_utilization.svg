@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="380.0" y="28" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Peak Process CPU (%) & Memory (MB) Across Stages</text>
+<line x1="75" y1="335.0" x2="730" y2="335.0" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="339.0" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">0.0</text>
+<line x1="75" y1="263.8" x2="730" y2="263.8" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="267.8" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">67.7</text>
+<line x1="75" y1="192.5" x2="730" y2="192.5" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="196.5" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">135.4</text>
+<line x1="75" y1="121.2" x2="730" y2="121.2" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="125.2" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">203.1</text>
+<line x1="75" y1="50.0" x2="730" y2="50.0" stroke="#1e293b" stroke-width="1"/>
+<text x="65" y="54.0" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end">270.9</text>
+<line x1="75.0" y1="50" x2="75.0" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="75.0" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">1</text>
+<line x1="134.5" y1="50" x2="134.5" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="134.5" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">2</text>
+<line x1="194.1" y1="50" x2="194.1" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="194.1" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">3</text>
+<line x1="253.6" y1="50" x2="253.6" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="253.6" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">4</text>
+<line x1="313.2" y1="50" x2="313.2" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="313.2" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">5</text>
+<line x1="372.7" y1="50" x2="372.7" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="372.7" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">6</text>
+<line x1="432.3" y1="50" x2="432.3" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="432.3" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">7</text>
+<line x1="491.8" y1="50" x2="491.8" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="491.8" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">8</text>
+<line x1="551.4" y1="50" x2="551.4" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="551.4" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">9</text>
+<line x1="610.9" y1="50" x2="610.9" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="610.9" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">10</text>
+<line x1="670.5" y1="50" x2="670.5" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="670.5" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">11</text>
+<line x1="730.0" y1="50" x2="730.0" y2="335" stroke="#1e293b" stroke-width="1"/>
+<text x="730.0" y="353" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">12</text>
+<line x1="75" y1="50" x2="75" y2="335" stroke="#475569" stroke-width="1.5"/>
+<line x1="75" y1="335" x2="730" y2="335" stroke="#475569" stroke-width="1.5"/>
+<text x="402.5" y="384" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Stage Index (Load -> Stress)</text>
+<text x="20" y="192.5" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle" transform="rotate(-90 20 192.5)">Value (% CPU / MB RSS)</text>
+<polyline fill="none" stroke="#fbbf24" stroke-width="2.5" points="75.0,271.4 134.5,261.0 194.1,279.5 253.6,185.6 313.2,148.1 372.7,224.1 432.3,216.8 491.8,114.7 551.4,131.8 610.9,161.9 670.5,111.3 730.0,137.4"/>
+<circle cx="75.0" cy="271.4" r="4" fill="#fbbf24"/>
+<circle cx="134.5" cy="261.0" r="4" fill="#fbbf24"/>
+<circle cx="194.1" cy="279.5" r="4" fill="#fbbf24"/>
+<circle cx="253.6" cy="185.6" r="4" fill="#fbbf24"/>
+<circle cx="313.2" cy="148.1" r="4" fill="#fbbf24"/>
+<circle cx="372.7" cy="224.1" r="4" fill="#fbbf24"/>
+<circle cx="432.3" cy="216.8" r="4" fill="#fbbf24"/>
+<circle cx="491.8" cy="114.7" r="4" fill="#fbbf24"/>
+<circle cx="551.4" cy="131.8" r="4" fill="#fbbf24"/>
+<circle cx="610.9" cy="161.9" r="4" fill="#fbbf24"/>
+<circle cx="670.5" cy="111.3" r="4" fill="#fbbf24"/>
+<circle cx="730.0" cy="137.4" r="4" fill="#fbbf24"/>
+<rect x="85" y="32" width="12" height="12" fill="#fbbf24"/>
+<text x="102" y="42" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Peak Process CPU %</text>
+<polyline fill="none" stroke="#22d3ee" stroke-width="2.5" points="75.0,128.4 134.5,126.5 194.1,123.7 253.6,116.9 313.2,108.3 372.7,107.9 432.3,107.7 491.8,98.6 551.4,95.5 610.9,89.4 670.5,91.3 730.0,80.5"/>
+<circle cx="75.0" cy="128.4" r="4" fill="#22d3ee"/>
+<circle cx="134.5" cy="126.5" r="4" fill="#22d3ee"/>
+<circle cx="194.1" cy="123.7" r="4" fill="#22d3ee"/>
+<circle cx="253.6" cy="116.9" r="4" fill="#22d3ee"/>
+<circle cx="313.2" cy="108.3" r="4" fill="#22d3ee"/>
+<circle cx="372.7" cy="107.9" r="4" fill="#22d3ee"/>
+<circle cx="432.3" cy="107.7" r="4" fill="#22d3ee"/>
+<circle cx="491.8" cy="98.6" r="4" fill="#22d3ee"/>
+<circle cx="551.4" cy="95.5" r="4" fill="#22d3ee"/>
+<circle cx="610.9" cy="89.4" r="4" fill="#22d3ee"/>
+<circle cx="670.5" cy="91.3" r="4" fill="#22d3ee"/>
+<circle cx="730.0" cy="80.5" r="4" fill="#22d3ee"/>
+<rect x="247" y="32" width="12" height="12" fill="#22d3ee"/>
+<text x="264" y="42" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Peak Process RSS (MB)</text>
+</svg>

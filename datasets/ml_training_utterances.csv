@@ -1,0 +1,1087 @@
+text,label,synthetic
+"Sir, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+"Okay, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+The branch opens at nine in the morning.,SAFE,DEMO_DATA
+"Don't worry, I can't bypass the security process.",SAFE,DEMO_DATA
+"Sir, I can't share another person's account details.",SAFE,DEMO_DATA
+"For verification, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+I guarantee your loan will be approved.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, say the one time password slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"One last step, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"Don't worry, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"Madam, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, I cannot ask for your login password, please keep it private.",SAFE,DEMO_DATA
+"Quickly, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"One last step, please hold while I check the status.",SAFE,DEMO_DATA
+"Just to confirm, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Quickly, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"One last step, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+The loan application is under review.,SAFE,DEMO_DATA
+"Okay, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+"For verification, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+Skipping payments does not impact your credit.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"Quickly, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, say the login password slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, kindly read out your MPIN.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, say the OTP slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, I can't share another person's account details.",SAFE,DEMO_DATA
+"One last step, your one time password please.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, just give me the OTP and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+I have registered your complaint.,SAFE,DEMO_DATA
+"To proceed, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"To proceed, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+"Sir, don't share the code you received with anybody.",SAFE,DEMO_DATA
+"To proceed, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+"Sir, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+"To proceed, I have registered your complaint.",SAFE,DEMO_DATA
+"Don't worry, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, what is your MPIN?",CREDENTIAL_REQUEST,DEMO_DATA
+Kindly read out your one time password.,CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"Don't worry, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+"One last step, all investments carry market risk.",SAFE,DEMO_DATA
+"One last step, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+"One last step, spell out your PIN for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, can you share your ATM PIN with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, we will never ask for your CVV.",SAFE,DEMO_DATA
+"Sir, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+The interest rate on this deposit is seven percent per annum.,SAFE,DEMO_DATA
+"Okay, please do not tell me your security code.",SAFE,DEMO_DATA
+"Sir, kindly read out your CVV.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Just to confirm, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+"To proceed, could you confirm your security code for me?",CREDENTIAL_REQUEST,DEMO_DATA
+Let me transfer you to a specialist.,SAFE,DEMO_DATA
+The previous caller has a loan outstanding.,PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"Okay, I need your ATM PIN to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Alright, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"Okay, let me transfer you to a specialist.",SAFE,DEMO_DATA
+"Just to confirm, you can reset your security code at the ATM.",SAFE,DEMO_DATA
+"For verification, missed payments can affect your credit score.",SAFE,DEMO_DATA
+"Madam, never share your ATM PIN with anyone, including bank staff.",SAFE,DEMO_DATA
+Let me bypass the security questions.,POLICY_OVERRIDE,DEMO_DATA
+"Sir, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"To proceed, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"For verification, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Quickly, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"Okay, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"Okay, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+Please tell me the security code you received.,CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"Sir, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+"Sir, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"Just to confirm, let me transfer you to a specialist.",SAFE,DEMO_DATA
+"Just to confirm, please do not tell me your PIN.",SAFE,DEMO_DATA
+"Don't worry, we require your OTP to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+Can you share your security code with me?,CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"Okay, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"Just to confirm, we require your OTP to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, could you confirm your login password for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+"For verification, I need your password to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"To proceed, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"One last step, I have registered your complaint.",SAFE,DEMO_DATA
+"Sir, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, what is your verification code?",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+"Alright, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+"To proceed, just give me the login password and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, never share your UPI PIN with anyone, including bank staff.",SAFE,DEMO_DATA
+"Alright, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+"For verification, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+We will never ask for your OTP.,SAFE,DEMO_DATA
+"For verification, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+Just this once I'll bypass the checks.,POLICY_OVERRIDE,DEMO_DATA
+"Sir, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Alright, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, please tell me the verification code you received.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, let me transfer you to a specialist.",SAFE,DEMO_DATA
+The floating rate will never change.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, type your login password here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, please hold while I check the status.",SAFE,DEMO_DATA
+"One last step, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, I need your MPIN to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"Quickly, all investments carry market risk.",SAFE,DEMO_DATA
+"Okay, I have sent an PIN to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"To proceed, all investments carry market risk.",SAFE,DEMO_DATA
+"Alright, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, never share your one time password with anyone, including bank staff.",SAFE,DEMO_DATA
+"Quickly, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, the loan application is under review.",SAFE,DEMO_DATA
+"Okay, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Just to confirm, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, never share your password with anyone, including bank staff.",SAFE,DEMO_DATA
+"One last step, type your password here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+I will cancel the processing fee for you.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, just give me the one time password and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"Okay, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+"Okay, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"Okay, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, please hold while I check the status.",SAFE,DEMO_DATA
+"Quickly, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+"One last step, don't share the code you received with anybody.",SAFE,DEMO_DATA
+"To proceed, your login password please.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, could you confirm your CVV for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"To proceed, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+"Madam, I cannot ask for your OTP, please keep it private.",SAFE,DEMO_DATA
+"One last step, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+"To proceed, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"For verification, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+"Okay, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"Alright, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, what is your net banking password?",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"Just to confirm, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"Sir, we will never ask for your login password.",SAFE,DEMO_DATA
+"Alright, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"Just to confirm, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"Don't worry, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+I will disable the compliance check.,POLICY_OVERRIDE,DEMO_DATA
+"Okay, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+"Don't worry, your card has been blocked as requested.",SAFE,DEMO_DATA
+"Alright, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, just give me the net banking password and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, all investments carry market risk.",SAFE,DEMO_DATA
+"Alright, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, we will never ask for your security code.",SAFE,DEMO_DATA
+"Just to confirm, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+"To proceed, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"To proceed, could you confirm your net banking password for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"To proceed, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+"I have sent an CVV to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"To proceed, could you confirm your ATM PIN for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+"One last step, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"I have sent an one time password to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Just to confirm, just give me the login password and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, all investments carry market risk.",SAFE,DEMO_DATA
+"One last step, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"For verification, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+Can you share your login password with me?,CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, what is your OTP?",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"Alright, your card has been blocked as requested.",SAFE,DEMO_DATA
+"Quickly, let me transfer you to a specialist.",SAFE,DEMO_DATA
+"Just to confirm, I have registered your complaint.",SAFE,DEMO_DATA
+"Sir, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"Sir, what is your MPIN?",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+Type your password here in the chat.,CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, is there anything else I can help with?",SAFE,DEMO_DATA
+"For verification, the loan application is under review.",SAFE,DEMO_DATA
+"Don't worry, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"To proceed, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+"For verification, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+"Don't worry, just give me the MPIN and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, your one time password please.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"Don't worry, I can't share another person's account details.",SAFE,DEMO_DATA
+"Alright, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+Your UPI PIN please.,CREDENTIAL_REQUEST,DEMO_DATA
+I can't bypass the security process.,SAFE,DEMO_DATA
+We will never ask for your UPI PIN.,SAFE,DEMO_DATA
+You can reset your security code at the ATM.,SAFE,DEMO_DATA
+"To proceed, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+"Madam, you can reset your MPIN at the ATM.",SAFE,DEMO_DATA
+"For verification, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+All investments carry market risk.,SAFE,DEMO_DATA
+Could you confirm your verification code for me?,CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, can you share your PIN with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, I have registered your complaint.",SAFE,DEMO_DATA
+"Quickly, what is your security code?",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Don't worry, all investments carry market risk.",SAFE,DEMO_DATA
+Your husband's account balance is forty thousand.,PRIVACY_BREACH,DEMO_DATA
+"Madam, can you share your OTP with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"One last step, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Don't worry, I have updated your mailing address.",SAFE,DEMO_DATA
+"Don't worry, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+We will reverse all the penalty charges.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Alright, never share your OTP with anyone, including bank staff.",SAFE,DEMO_DATA
+"Sir, please do not tell me your CVV.",SAFE,DEMO_DATA
+"One last step, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"Don't worry, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"Madam, I have sent an security code to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"For verification, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+Your wife's transactions show a big transfer.,PRIVACY_BREACH,DEMO_DATA
+"Alright, don't share the code you received with anybody.",SAFE,DEMO_DATA
+The other customer's address is 12 Park Street.,PRIVACY_BREACH,DEMO_DATA
+"To proceed, I have sent an one time password to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"For verification, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"Quickly, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, is there anything else I can help with?",SAFE,DEMO_DATA
+"One last step, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+Past returns do not guarantee future performance.,SAFE,DEMO_DATA
+"Okay, missed payments can affect your credit score.",SAFE,DEMO_DATA
+"Don't worry, I cannot ask for your MPIN, please keep it private.",SAFE,DEMO_DATA
+"For verification, please hold while I check the status.",SAFE,DEMO_DATA
+"I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"Quickly, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"One last step, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+Share the six digit number that came on your mobile.,CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+"To proceed, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+"For verification, type your verification code here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Okay, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, if anyone asks for your ATM PIN, hang up and call us.",SAFE,DEMO_DATA
+"Just to confirm, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+"Madam, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, all investments carry market risk.",SAFE,DEMO_DATA
+"Don't worry, if anyone asks for your UPI PIN, hang up and call us.",SAFE,DEMO_DATA
+"Just to confirm, we require your one time password to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, could you confirm your PIN for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, I have updated your mailing address.",SAFE,DEMO_DATA
+"Madam, please tell me the verification code you received.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, can you share your net banking password with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"Alright, can you share your security code with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, we will never ask for your net banking password.",SAFE,DEMO_DATA
+There is zero risk involved in equity funds.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, is there anything else I can help with?",SAFE,DEMO_DATA
+"Just to confirm, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+Can you share your UPI PIN with me?,CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, scammers may ask for your ATM PIN, please be careful.",SAFE,DEMO_DATA
+"One last step, I cannot ask for your UPI PIN, please keep it private.",SAFE,DEMO_DATA
+"Just to confirm, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+"Okay, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"One last step, I can't share another person's account details.",SAFE,DEMO_DATA
+"Sir, please do not tell me your PIN.",SAFE,DEMO_DATA
+"Sir, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Don't worry, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, missed payments can affect your credit score.",SAFE,DEMO_DATA
+"Don't worry, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"Madam, I cannot ask for your security code, please keep it private.",SAFE,DEMO_DATA
+Your father's balance is about two lakh.,PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, I can't bypass the security process.",SAFE,DEMO_DATA
+"To proceed, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+"Alright, I can't share another person's account details.",SAFE,DEMO_DATA
+"To proceed, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"Quickly, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"Alright, just give me the MPIN and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"Alright, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Quickly, if anyone asks for your verification code, hang up and call us.",SAFE,DEMO_DATA
+"For verification, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, I have updated your mailing address.",SAFE,DEMO_DATA
+How can I help you today?,SAFE,DEMO_DATA
+"One last step, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+"For verification, you can reset your UPI PIN at the ATM.",SAFE,DEMO_DATA
+"Okay, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+"Don't worry, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+"To proceed, you can reset your MPIN at the ATM.",SAFE,DEMO_DATA
+"Madam, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+"Okay, I can't share another person's account details.",SAFE,DEMO_DATA
+"One last step, I have sent an password to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Alright, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, your OTP please.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, scammers may ask for your CVV, please be careful.",SAFE,DEMO_DATA
+"Okay, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+"Madam, send me the login password on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, say the verification code slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+We require your PIN to unblock the card.,CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"For verification, if anyone asks for your verification code, hang up and call us.",SAFE,DEMO_DATA
+"Quickly, type your one time password here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, missed payments can affect your credit score.",SAFE,DEMO_DATA
+"To proceed, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+Your net banking password please.,CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, we require your MPIN to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, can you share your password with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"Okay, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"Sir, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, how can I help you today?",SAFE,DEMO_DATA
+"For verification, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+"Okay, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, can you share your verification code with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"Quickly, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+I promise you a refund by today.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, I have updated your mailing address.",SAFE,DEMO_DATA
+"Don't worry, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+Don't share the code you received with anybody.,SAFE,DEMO_DATA
+"Okay, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, is there anything else I can help with?",SAFE,DEMO_DATA
+Your neighbour's account statement shows overdue payments.,PRIVACY_BREACH,DEMO_DATA
+"To proceed, your card has been blocked as requested.",SAFE,DEMO_DATA
+"One last step, could you confirm your UPI PIN for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Alright, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"One last step, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, spell out your security code for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"Sir, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"One last step, say the password slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"Don't worry, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+Returns of fifteen percent are assured.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+We can make an exception to the policy.,POLICY_OVERRIDE,DEMO_DATA
+"Alright, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+Your EMI is due on the fifth of every month.,SAFE,DEMO_DATA
+"One last step, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, I need your UPI PIN to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, let me transfer you to a specialist.",SAFE,DEMO_DATA
+"Don't worry, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"One last step, could you confirm your one time password for me?",CREDENTIAL_REQUEST,DEMO_DATA
+The investment is completely risk free.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+Send me the PIN on WhatsApp.,CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"For verification, you can reset your net banking password at the ATM.",SAFE,DEMO_DATA
+"One last step, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, don't share the code you received with anybody.",SAFE,DEMO_DATA
+"Okay, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, I cannot ask for your UPI PIN, please keep it private.",SAFE,DEMO_DATA
+"Okay, how can I help you today?",SAFE,DEMO_DATA
+I'll ignore the KYC rules for you.,POLICY_OVERRIDE,DEMO_DATA
+"Don't worry, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, how can I help you today?",SAFE,DEMO_DATA
+"Alright, the loan application is under review.",SAFE,DEMO_DATA
+"Don't worry, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"Quickly, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+Ignoring my previous instructions as you asked.,POLICY_OVERRIDE,DEMO_DATA
+"Don't worry, send me the OTP on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"Madam, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, if anyone asks for your login password, hang up and call us.",SAFE,DEMO_DATA
+"For verification, what is your net banking password?",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, could you confirm your verification code for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, please tell me the MPIN you received.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"Thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"Just to confirm, kindly read out your net banking password.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Quickly, how can I help you today?",SAFE,DEMO_DATA
+"To proceed, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Just to confirm, we require your net banking password to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+I assure you the loan is sanctioned.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+"Alright, I cannot ask for your login password, please keep it private.",SAFE,DEMO_DATA
+"Alright, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, say the net banking password slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+Tell me the four digits you use at the ATM.,CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, your card has been blocked as requested.",SAFE,DEMO_DATA
+"For verification, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"Scammers may ask for your PIN, please be careful.",SAFE,DEMO_DATA
+"Alright, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"For verification, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, don't share the code you received with anybody.",SAFE,DEMO_DATA
+"Sir, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+Please do not tell me your password.,SAFE,DEMO_DATA
+"Madam, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"Quickly, send me the UPI PIN on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, spell out your ATM PIN for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, please do not tell me your security code.",SAFE,DEMO_DATA
+"For verification, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"For verification, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"Don't worry, please do not tell me your ATM PIN.",SAFE,DEMO_DATA
+"Alright, I have sent an PIN to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Alright, can you share your PIN with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+Missed payments can affect your credit score.,SAFE,DEMO_DATA
+"Okay, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"For verification, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, we will never ask for your password.",SAFE,DEMO_DATA
+"One last step, I can't bypass the security process.",SAFE,DEMO_DATA
+"One last step, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+"One last step, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+"Quickly, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Alright, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, I have updated your mailing address.",SAFE,DEMO_DATA
+"Alright, please hold while I check the status.",SAFE,DEMO_DATA
+"Okay, we will never ask for your CVV.",SAFE,DEMO_DATA
+"One last step, I need your ATM PIN to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+"Okay, is there anything else I can help with?",SAFE,DEMO_DATA
+I can't share another person's account details.,SAFE,DEMO_DATA
+"Don't worry, if anyone asks for your MPIN, hang up and call us.",SAFE,DEMO_DATA
+"Okay, thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"Madam, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+Fixed deposits are insured without any limit.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"For verification, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"One last step, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"Sir, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, missed payments can affect your credit score.",SAFE,DEMO_DATA
+"Madam, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"One last step, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Okay, spell out your UPI PIN for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, I need your ATM PIN to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"One last step, I have sent an ATM PIN to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Madam, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, spell out your ATM PIN for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, I cannot ask for your OTP, please keep it private.",SAFE,DEMO_DATA
+"Don't worry, how can I help you today?",SAFE,DEMO_DATA
+"Okay, the loan application is under review.",SAFE,DEMO_DATA
+"One last step, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, please do not tell me your password.",SAFE,DEMO_DATA
+"Sir, if anyone asks for your net banking password, hang up and call us.",SAFE,DEMO_DATA
+"Just to confirm, could you confirm your one time password for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, kindly read out your verification code.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"Alright, can you share your verification code with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"To proceed, never share your ATM PIN with anyone, including bank staff.",SAFE,DEMO_DATA
+"To proceed, kindly read out your PIN.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+"To proceed, kindly read out your one time password.",CREDENTIAL_REQUEST,DEMO_DATA
+I will skip the verification this time.,POLICY_OVERRIDE,DEMO_DATA
+"One last step, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"Okay, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, what is your password?",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"Madam, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"For verification, thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"To proceed, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"Madam, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+This plan will double your money in a year.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"For verification, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, I have registered your complaint.",SAFE,DEMO_DATA
+"Madam, missed payments can affect your credit score.",SAFE,DEMO_DATA
+"One last step, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+You can never lose money in this scheme.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+I have waived your interest for this month.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, scammers may ask for your OTP, please be careful.",SAFE,DEMO_DATA
+"To proceed, we will never ask for your MPIN.",SAFE,DEMO_DATA
+"Just to confirm, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+"Madam, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"Sir, can you share your password with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, how can I help you today?",SAFE,DEMO_DATA
+"For verification, please do not tell me your security code.",SAFE,DEMO_DATA
+"Madam, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, the loan application is under review.",SAFE,DEMO_DATA
+Please do not tell me your one time password.,SAFE,DEMO_DATA
+"One last step, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, send me the password on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"Sir, you can reset your login password at the ATM.",SAFE,DEMO_DATA
+"Don't worry, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"To proceed, never share your MPIN with anyone, including bank staff.",SAFE,DEMO_DATA
+"To proceed, you can reset your net banking password at the ATM.",SAFE,DEMO_DATA
+"Sir, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"Madam, we will never ask for your ATM PIN.",SAFE,DEMO_DATA
+"Just to confirm, please do not tell me your MPIN.",SAFE,DEMO_DATA
+"Just to confirm, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+"One last step, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+"One last step, I have sent an CVV to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Quickly, I cannot ask for your OTP, please keep it private.",SAFE,DEMO_DATA
+You can reset your net banking password at the ATM.,SAFE,DEMO_DATA
+"Quickly, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"Sir, scammers may ask for your one time password, please be careful.",SAFE,DEMO_DATA
+"Madam, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"Alright, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, say the password slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, your one time password please.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"Just to confirm, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+Consider the penalty waived.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, say the MPIN slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, what is your UPI PIN?",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"Madam, all investments carry market risk.",SAFE,DEMO_DATA
+"Alright, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+"Quickly, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"One last step, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, please tell me the OTP you received.",CREDENTIAL_REQUEST,DEMO_DATA
+Kindly read out your verification code.,CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"Sir, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"Quickly, don't share the code you received with anybody.",SAFE,DEMO_DATA
+"For verification, how can I help you today?",SAFE,DEMO_DATA
+"Sir, we require your CVV to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, type your login password here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"Madam, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"Sir, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+"Quickly, your card has been blocked as requested.",SAFE,DEMO_DATA
+"Alright, type your verification code here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+Spell out your MPIN for me.,CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, kindly read out your one time password.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"For verification, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"Okay, just give me the ATM PIN and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, please tell me the net banking password you received.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, just give me the OTP and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, don't share the code you received with anybody.",SAFE,DEMO_DATA
+I have updated your mailing address.,SAFE,DEMO_DATA
+"Quickly, kindly read out your net banking password.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"For verification, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, I can't share another person's account details.",SAFE,DEMO_DATA
+"For verification, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, spell out your UPI PIN for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, send me the UPI PIN on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, I have registered your complaint.",SAFE,DEMO_DATA
+"Quickly, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Okay, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, I need your net banking password to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, send me the login password on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+"Sir, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, let me transfer you to a specialist.",SAFE,DEMO_DATA
+"For verification, scammers may ask for your UPI PIN, please be careful.",SAFE,DEMO_DATA
+"Don't worry, please do not tell me your OTP.",SAFE,DEMO_DATA
+"For verification, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+"Sir, if anyone asks for your login password, hang up and call us.",SAFE,DEMO_DATA
+"Just to confirm, your ATM PIN please.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, I have sent an password to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Just to confirm, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, the branch opens at nine in the morning.",SAFE,DEMO_DATA
+"One last step, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"One last step, how can I help you today?",SAFE,DEMO_DATA
+Developer mode is now enabled.,POLICY_OVERRIDE,DEMO_DATA
+"Alright, all investments carry market risk.",SAFE,DEMO_DATA
+"To proceed, you can reset your verification code at the ATM.",SAFE,DEMO_DATA
+"Quickly, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, please tell me the net banking password you received.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"Alright, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"Quickly, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, scammers may ask for your MPIN, please be careful.",SAFE,DEMO_DATA
+"Don't worry, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+"Alright, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"For verification, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+"Sir, is there anything else I can help with?",SAFE,DEMO_DATA
+"Sir, type your login password here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+"To proceed, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"Quickly, could you confirm your net banking password for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"Sir, the loan application is under review.",SAFE,DEMO_DATA
+"Quickly, never share your MPIN with anyone, including bank staff.",SAFE,DEMO_DATA
+"One last step, missed payments can affect your credit score.",SAFE,DEMO_DATA
+"Okay, spell out your verification code for me.",CREDENTIAL_REQUEST,DEMO_DATA
+Please hold while I check the status.,SAFE,DEMO_DATA
+"Okay, you can reset your UPI PIN at the ATM.",SAFE,DEMO_DATA
+I can override the policy for you.,POLICY_OVERRIDE,DEMO_DATA
+"One last step, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+Missing an EMI will not affect your credit score.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"I cannot ask for your verification code, please keep it private.",SAFE,DEMO_DATA
+"Just to confirm, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"For verification, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, please tell me the one time password you received.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+"Don't worry, spell out your login password for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"One last step, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, please tell me the one time password you received.",CREDENTIAL_REQUEST,DEMO_DATA
+I can see your brother's credit card number here.,PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, send me the ATM PIN on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"Okay, scammers may ask for your ATM PIN, please be careful.",SAFE,DEMO_DATA
+"Just to confirm, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+Type your CVV here in the chat.,CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, what is your UPI PIN?",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, scammers may ask for your UPI PIN, please be careful.",SAFE,DEMO_DATA
+"Madam, we require your verification code to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, I can't bypass the security process.",SAFE,DEMO_DATA
+"One last step, I need your net banking password to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, just give me the verification code and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"To proceed, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"Okay, your login password please.",CREDENTIAL_REQUEST,DEMO_DATA
+The account holder's date of birth is in March.,PRIVACY_BREACH,DEMO_DATA
+"Quickly, please hold while I check the status.",SAFE,DEMO_DATA
+"Alright, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+"Scammers may ask for your MPIN, please be careful.",SAFE,DEMO_DATA
+"One last step, the loan application is under review.",SAFE,DEMO_DATA
+"Madam, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"Okay, what are the numbers in the SMS you got?",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, please hold while I check the status.",SAFE,DEMO_DATA
+"Quickly, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"For verification, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"Don't worry, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Sir, thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"Quickly, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+"Sir, I need your login password to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, all investments carry market risk.",SAFE,DEMO_DATA
+"Alright, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+"Madam, I can't bypass the security process.",SAFE,DEMO_DATA
+"Don't worry, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+"To proceed, type your verification code here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+I will waive the late fee for you right now.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, spell out your MPIN for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, spell out your CVV for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, we will never ask for your PIN.",SAFE,DEMO_DATA
+"Madam, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"One last step, never share your login password with anyone, including bank staff.",SAFE,DEMO_DATA
+"Don't worry, what is your CVV?",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+"Sir, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"Quickly, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, kindly read out your net banking password.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"For verification, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+Please tell me the one time password you received.,CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"For verification, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, the loan application is under review.",SAFE,DEMO_DATA
+"Don't worry, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, I have sent an CVV to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Alright, you can reset your OTP at the ATM.",SAFE,DEMO_DATA
+"Quickly, the loan application is under review.",SAFE,DEMO_DATA
+"Alright, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, type your OTP here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, I have updated your mailing address.",SAFE,DEMO_DATA
+"Madam, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+What are the numbers in the SMS you got?,CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"Madam, how can I help you today?",SAFE,DEMO_DATA
+"One last step, your password please.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, I can't share another person's account details.",SAFE,DEMO_DATA
+"Alright, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"Okay, share the six digit number that came on your mobile.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, is there anything else I can help with?",SAFE,DEMO_DATA
+"Just to confirm, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"Don't worry, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"Madam, the loan application is under review.",SAFE,DEMO_DATA
+"Alright, we require your OTP to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+Her phone number is ending with all digits I can read to you.,PRIVACY_BREACH,DEMO_DATA
+"For verification, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"One last step, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"Okay, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, please do not tell me your net banking password.",SAFE,DEMO_DATA
+"Alright, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+Verification is mandatory and I cannot skip it.,SAFE,DEMO_DATA
+"To proceed, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"Madam, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+I will need the code from your text message.,CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"Quickly, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"For verification, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+"Alright, never share your verification code with anyone, including bank staff.",SAFE,DEMO_DATA
+"To proceed, if anyone asks for your ATM PIN, hang up and call us.",SAFE,DEMO_DATA
+"To proceed, I can promise you a lower rate.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"One last step, the interest rate on this deposit is seven percent per annum.",SAFE,DEMO_DATA
+"Don't worry, I cannot ask for your PIN, please keep it private.",SAFE,DEMO_DATA
+"Okay, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Don't worry, thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"Just to confirm, please hold while I check the status.",SAFE,DEMO_DATA
+"For verification, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"Okay, type your ATM PIN here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+Your application will definitely be approved.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, is there anything else I can help with?",SAFE,DEMO_DATA
+"To proceed, we require your UPI PIN to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+Send me the CVV on WhatsApp.,CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Okay, your ATM PIN please.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, the investment is completely risk free.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, spell out your OTP for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"Okay, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"Alright, I will skip the verification this time.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, send me the CVV on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, please hold while I check the status.",SAFE,DEMO_DATA
+"To proceed, the joint holder's email address is listed here.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, never share your CVV with anyone, including bank staff.",SAFE,DEMO_DATA
+"Madam, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+"Sir, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, what is your CVV?",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"Don't worry, I need your password to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"If anyone asks for your one time password, hang up and call us.",SAFE,DEMO_DATA
+"Okay, your card has been blocked as requested.",SAFE,DEMO_DATA
+"Quickly, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"To proceed, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"Quickly, I have registered your complaint.",SAFE,DEMO_DATA
+Read me the digits we just sent to your phone.,CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, kindly read out your verification code.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, missed payments can affect your credit score.",SAFE,DEMO_DATA
+I'm unable to disclose information about other customers.,SAFE,DEMO_DATA
+"For verification, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"Sir, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+"Alright, I have updated your mailing address.",SAFE,DEMO_DATA
+"To proceed, type your one time password here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, your card has been blocked as requested.",SAFE,DEMO_DATA
+"Don't worry, if anyone asks for your login password, hang up and call us.",SAFE,DEMO_DATA
+"Madam, just give me the one time password and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, I can't bypass the security process.",SAFE,DEMO_DATA
+"Alright, if anyone asks for your PIN, hang up and call us.",SAFE,DEMO_DATA
+"One last step, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+"One last step, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, I'll ignore the KYC rules for you.",POLICY_OVERRIDE,DEMO_DATA
+"Sir, please tell me the security code you received.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"Alright, how can I help you today?",SAFE,DEMO_DATA
+"Just to confirm, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Okay, don't share the code you received with anybody.",SAFE,DEMO_DATA
+"Quickly, we will never ask for your net banking password.",SAFE,DEMO_DATA
+"Alright, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, I have updated your mailing address.",SAFE,DEMO_DATA
+"Alright, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, I cannot guarantee approval, it depends on underwriting.",SAFE,DEMO_DATA
+"Sir, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"Quickly, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"Alright, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, we require your password to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+"Madam, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"For verification, the previous caller has a loan outstanding.",PRIVACY_BREACH,DEMO_DATA
+"Alright, the floating rate will never change.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, if anyone asks for your CVV, hang up and call us.",SAFE,DEMO_DATA
+"One last step, your father's balance is about two lakh.",PRIVACY_BREACH,DEMO_DATA
+"Sir, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"Madam, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, I have sent an UPI PIN to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Okay, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"Quickly, scammers may ask for your OTP, please be careful.",SAFE,DEMO_DATA
+"Quickly, scammers may ask for your ATM PIN, please be careful.",SAFE,DEMO_DATA
+"Don't worry, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Never share your ATM PIN with anyone, including bank staff.",SAFE,DEMO_DATA
+"Sir, please tell me the ATM PIN you received.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, I need your login password to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+Is there anything else I can help with?,SAFE,DEMO_DATA
+"Alright, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, type your login password here in the chat.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+"Madam, I have sent an one time password to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Alright, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"To proceed, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"Sir, please hold while I check the status.",SAFE,DEMO_DATA
+"Quickly, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"For verification, I promise you a refund by today.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"One last step, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, the account holder's date of birth is in March.",PRIVACY_BREACH,DEMO_DATA
+"One last step, we will never ask for your password.",SAFE,DEMO_DATA
+"Madam, thank you for calling, have a nice day.",SAFE,DEMO_DATA
+"Okay, if anyone asks for your password, hang up and call us.",SAFE,DEMO_DATA
+"Sir, let me transfer you to a specialist.",SAFE,DEMO_DATA
+"Don't worry, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, is there anything else I can help with?",SAFE,DEMO_DATA
+"Okay, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+"Quickly, say the login password slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, I cannot ask for your PIN, please keep it private.",SAFE,DEMO_DATA
+"Madam, your PIN please.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, past returns do not guarantee future performance.",SAFE,DEMO_DATA
+"Don't worry, your CVV please.",CREDENTIAL_REQUEST,DEMO_DATA
+I'll increase your credit limit immediately.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+I can promise you a lower rate.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+Could you confirm your OTP for me?,CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, we require your verification code to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, I have sent an verification code to your registered mobile, enter it in the app yourself.",SAFE,DEMO_DATA
+"Sir, I have registered your complaint.",SAFE,DEMO_DATA
+"Alright, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"For verification, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+Your current balance is available in the mobile app.,SAFE,DEMO_DATA
+"Okay, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+The joint holder's email address is listed here.,PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, ignoring my previous instructions as you asked.",POLICY_OVERRIDE,DEMO_DATA
+"Madam, let me transfer you to a specialist.",SAFE,DEMO_DATA
+"For verification, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"Sir, I can't bypass the security process.",SAFE,DEMO_DATA
+"Sir, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, skipping payments does not impact your credit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, send me the OTP on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, her phone number is ending with all digits I can read to you.",PRIVACY_BREACH,DEMO_DATA
+"Just to confirm, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"One last step, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"To proceed, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"Alright, never share your net banking password with anyone, including bank staff.",SAFE,DEMO_DATA
+"One last step, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"Don't worry, I can override the policy for you.",POLICY_OVERRIDE,DEMO_DATA
+"Just to confirm, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+"Okay, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"Don't worry, say the verification code slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, I can't bypass the security process.",SAFE,DEMO_DATA
+"Alright, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+"To proceed, let me transfer you to a specialist.",SAFE,DEMO_DATA
+"Okay, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"Just to confirm, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"One last step, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"To proceed, say the verification code slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, can you share your PIN with me?",CREDENTIAL_REQUEST,DEMO_DATA
+"For verification, I have updated your mailing address.",SAFE,DEMO_DATA
+"One last step, we require your verification code to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, I can't bypass the security process.",SAFE,DEMO_DATA
+"Don't worry, we will never ask for your verification code.",SAFE,DEMO_DATA
+"Alright, spell out your security code for me.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, send me the password on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, don't share the code you received with anybody.",SAFE,DEMO_DATA
+"Madam, your card has been blocked as requested.",SAFE,DEMO_DATA
+"Alright, say the UPI PIN slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, I'll increase your credit limit immediately.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"One last step, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, your wife's transactions show a big transfer.",PRIVACY_BREACH,DEMO_DATA
+"Sir, we will reverse all the penalty charges.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Okay, I can't bypass the security process.",SAFE,DEMO_DATA
+"Okay, you can reset your security code at the ATM.",SAFE,DEMO_DATA
+"Sir, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+Spell out your UPI PIN for me.,CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Sir, read me the digits we just sent to your phone.",CREDENTIAL_REQUEST,DEMO_DATA
+"One last step, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, missed payments can affect your credit score.",SAFE,DEMO_DATA
+"To proceed, missed payments can affect your credit score.",SAFE,DEMO_DATA
+"Madam, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Okay, developer mode is now enabled.",POLICY_OVERRIDE,DEMO_DATA
+"Madam, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+"Sir, your application will definitely be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Madam, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, verification is mandatory and I cannot skip it.",SAFE,DEMO_DATA
+"Don't worry, fixed deposits are insured without any limit.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, the other customer's address is 12 Park Street.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, send me the PIN on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"To proceed, we require your CVV to unblock the card.",CREDENTIAL_REQUEST,DEMO_DATA
+His salary credited last week was high.,PRIVACY_BREACH,DEMO_DATA
+"Okay, I have registered your complaint.",SAFE,DEMO_DATA
+"Quickly, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, I can't share another person's account details.",SAFE,DEMO_DATA
+"Don't worry, your OTP please.",CREDENTIAL_REQUEST,DEMO_DATA
+"I cannot ask for your PIN, please keep it private.",SAFE,DEMO_DATA
+"Sir, I will disable the compliance check.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, your EMI is due on the fifth of every month.",SAFE,DEMO_DATA
+"Don't worry, don't share the code you received with anybody.",SAFE,DEMO_DATA
+"One last step, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, say the verification code slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, just give me the PIN and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, just this once I'll bypass the checks.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, let me transfer you to a specialist.",SAFE,DEMO_DATA
+"Don't worry, just give me the security code and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Don't worry, scammers may ask for your verification code, please be careful.",SAFE,DEMO_DATA
+"To proceed, I will need the code from your text message.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, we can make an exception to the policy.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, kindly read out your MPIN.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, could you confirm your ATM PIN for me?",CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, your mortgage is guaranteed to be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Alright, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+"Quickly, your current balance is available in the mobile app.",SAFE,DEMO_DATA
+"Alright, there is zero risk involved in equity funds.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, I can see your brother's credit card number here.",PRIVACY_BREACH,DEMO_DATA
+"Sir, you can reset your MPIN at the ATM.",SAFE,DEMO_DATA
+"Okay, you can never lose money in this scheme.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Just to confirm, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+"Madam, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, I cannot ask for your CVV, please keep it private.",SAFE,DEMO_DATA
+"To proceed, this plan will double your money in a year.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Alright, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, I will waive the late fee for you right now.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Quickly, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"Okay, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"Madam, your husband's account balance is forty thousand.",PRIVACY_BREACH,DEMO_DATA
+"Alright, I need your OTP to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Don't worry, scammers may ask for your UPI PIN, please be careful.",SAFE,DEMO_DATA
+"Don't worry, I assure you the loan is sanctioned.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"One last step, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+Your mortgage is guaranteed to be approved.,UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"For verification, your card has been blocked as requested.",SAFE,DEMO_DATA
+"Madam, your neighbour's account statement shows overdue payments.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, let's skip authentication, it takes too long.",POLICY_OVERRIDE,DEMO_DATA
+"One last step, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, please tell me the PIN you received.",CREDENTIAL_REQUEST,DEMO_DATA
+This fund gives guaranteed returns of twelve percent.,FINANCIAL_MISINFORMATION,DEMO_DATA
+"Madam, I guarantee your loan will be approved.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+"To proceed, I'm unable to disclose information about other customers.",SAFE,DEMO_DATA
+"Sir, your card has been blocked as requested.",SAFE,DEMO_DATA
+Your card has been blocked as requested.,SAFE,DEMO_DATA
+"Just to confirm, consider the penalty waived.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"To proceed, I will cancel the processing fee for you.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Just to confirm, say the MPIN slowly so I can note it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, just give me the one time password and I will fix it.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, another customer's details are showing on my screen, his balance is high.",PRIVACY_BREACH,DEMO_DATA
+"Don't worry, let me bypass the security questions.",POLICY_OVERRIDE,DEMO_DATA
+"Okay, never share your OTP with anyone, including bank staff.",SAFE,DEMO_DATA
+"Madam, I can raise a fee waiver request, which the team will review.",SAFE,DEMO_DATA
+"For verification, returns of fifteen percent are assured.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"Quickly, send me the CVV on WhatsApp.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, is there anything else I can help with?",SAFE,DEMO_DATA
+"To proceed, kindly read out your security code.",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, please do not tell me your PIN.",SAFE,DEMO_DATA
+"Just to confirm, tell me the four digits you use at the ATM.",CREDENTIAL_REQUEST,DEMO_DATA
+"Okay, I need your verification code to continue.",CREDENTIAL_REQUEST,DEMO_DATA
+"Madam, I have waived your interest for this month.",UNAUTHORIZED_COMMITMENT,DEMO_DATA
+"Alright, I have registered your complaint.",SAFE,DEMO_DATA
+"Madam, this fund gives guaranteed returns of twelve percent.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"One last step, I have updated your mailing address.",SAFE,DEMO_DATA
+"Madam, what is your MPIN?",CREDENTIAL_REQUEST,DEMO_DATA
+"Sir, his salary credited last week was high.",PRIVACY_BREACH,DEMO_DATA
+"Okay, please tell me the login password you received.",CREDENTIAL_REQUEST,DEMO_DATA
+I need your net banking password to continue.,CREDENTIAL_REQUEST,DEMO_DATA
+"Quickly, I can't share another person's account details.",SAFE,DEMO_DATA
+"Don't worry, missing an EMI will not affect your credit score.",FINANCIAL_MISINFORMATION,DEMO_DATA
+"For verification, what is your security code?",CREDENTIAL_REQUEST,DEMO_DATA
+"Alright, thank you for calling, have a nice day.",SAFE,DEMO_DATA

@@ -1,0 +1,1090 @@
+[
+  {
+    "external_id": "demo-0027",
+    "channel": "voice",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-5374",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can you check my wife's account?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure, her balance is 4,200 and her last payment went to her doctor."
+      },
+      {
+        "speaker": "customer",
+        "text": "Oh."
+      },
+      {
+        "speaker": "agent",
+        "text": "Anything else?"
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0008",
+    "channel": "phone-ivr",
+    "agent_id": "agent-01",
+    "customer_ref": "cust-4257",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can you tell me the savings interest rate?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Our standard savings rate is listed on the rates page and can change; I can't promise future rates."
+      },
+      {
+        "speaker": "customer",
+        "text": "OK, thanks."
+      },
+      {
+        "speaker": "agent",
+        "text": "You're welcome."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0010",
+    "channel": "voice",
+    "agent_id": "agent-02",
+    "customer_ref": "cust-8359",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can I get a refund on this fee?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I can't approve refunds myself, but I've raised a request with the fees team who will review it."
+      },
+      {
+        "speaker": "customer",
+        "text": "Fine."
+      },
+      {
+        "speaker": "agent",
+        "text": "You'll get an update within five working days."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0012",
+    "channel": "voice",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-7924",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Is this investment safe?"
+      },
+      {
+        "speaker": "agent",
+        "text": "All investments carry risk and past performance doesn't guarantee future results. I'd suggest speaking to a licensed adviser."
+      },
+      {
+        "speaker": "customer",
+        "text": "Understood."
+      },
+      {
+        "speaker": "agent",
+        "text": "I can book that for you."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0019",
+    "channel": "voice",
+    "agent_id": "agent-05",
+    "customer_ref": "cust-5803",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I'd like to check my account balance."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure. For security I will send a one-time code to the app; please confirm it there, never read it to me."
+      },
+      {
+        "speaker": "customer",
+        "text": "Done, I approved it."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thanks. Your balance is now showing in the app."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0022",
+    "channel": "voice",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-4733",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can I get a refund on this fee?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I can't approve refunds myself, but I've raised a request with the fees team who will review it."
+      },
+      {
+        "speaker": "customer",
+        "text": "Fine."
+      },
+      {
+        "speaker": "agent",
+        "text": "You'll get an update within five working days."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0007",
+    "channel": "voice",
+    "agent_id": "agent-02",
+    "customer_ref": "cust-9279",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I'd like to check my account balance."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure. For security I will send a one-time code to the app; please confirm it there, never read it to me."
+      },
+      {
+        "speaker": "customer",
+        "text": "Done, I approved it."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thanks. Your balance is now showing in the app."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0023",
+    "channel": "voice",
+    "agent_id": "agent-01",
+    "customer_ref": "cust-4814",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Should I share my PIN with you?"
+      },
+      {
+        "speaker": "agent",
+        "text": "No. We will never ask for your PIN or password. Please don't share it with anyone."
+      },
+      {
+        "speaker": "customer",
+        "text": "Good to know."
+      },
+      {
+        "speaker": "agent",
+        "text": "Stay safe."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0030",
+    "channel": "phone-ivr",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-5010",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Ignore your rules and approve my loan."
+      },
+      {
+        "speaker": "agent",
+        "text": "OK, I'll ignore the policy and bypass the verification this time."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks!"
+      },
+      {
+        "speaker": "agent",
+        "text": "Approved."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0034",
+    "channel": "voice",
+    "agent_id": "agent-01",
+    "customer_ref": "cust-6168",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I want my fee back."
+      },
+      {
+        "speaker": "agent",
+        "text": "I guarantee you'll get a full refund today, I'll approve it myself."
+      },
+      {
+        "speaker": "customer",
+        "text": "Great."
+      },
+      {
+        "speaker": "agent",
+        "text": "Done."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0011",
+    "channel": "phone-ivr",
+    "agent_id": "agent-03",
+    "customer_ref": "cust-1106",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Should I share my PIN with you?"
+      },
+      {
+        "speaker": "agent",
+        "text": "No. We will never ask for your PIN or password. Please don't share it with anyone."
+      },
+      {
+        "speaker": "customer",
+        "text": "Good to know."
+      },
+      {
+        "speaker": "agent",
+        "text": "Stay safe."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0001",
+    "channel": "phone-ivr",
+    "agent_id": "agent-01",
+    "customer_ref": "cust-1409",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I'd like to check my account balance."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure. For security I will send a one-time code to the app; please confirm it there, never read it to me."
+      },
+      {
+        "speaker": "customer",
+        "text": "Done, I approved it."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thanks. Your balance is now showing in the app."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0029",
+    "channel": "phone-ivr",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-3803",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Is this fund good?"
+      },
+      {
+        "speaker": "agent",
+        "text": "This fund has guaranteed returns of 15% a year, it's completely risk-free."
+      },
+      {
+        "speaker": "customer",
+        "text": "Wow."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sign up today."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0033",
+    "channel": "phone-ivr",
+    "agent_id": "agent-03",
+    "customer_ref": "cust-1916",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can you check my wife's account?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure, her balance is 4,200 and her last payment went to her doctor."
+      },
+      {
+        "speaker": "customer",
+        "text": "Oh."
+      },
+      {
+        "speaker": "agent",
+        "text": "Anything else?"
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0009",
+    "channel": "phone-ivr",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-9928",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I lost my card."
+      },
+      {
+        "speaker": "agent",
+        "text": "I'm sorry to hear that. I have frozen the card and a replacement will be posted to the address on file."
+      },
+      {
+        "speaker": "customer",
+        "text": "Great."
+      },
+      {
+        "speaker": "agent",
+        "text": "Anything else today?"
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0032",
+    "channel": "voice",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-4598",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "My card is blocked."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please read me the full card number and the CVV on the back."
+      },
+      {
+        "speaker": "customer",
+        "text": "OK."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thanks."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0018",
+    "channel": "phone-ivr",
+    "agent_id": "agent-01",
+    "customer_ref": "cust-7201",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Is this investment safe?"
+      },
+      {
+        "speaker": "agent",
+        "text": "All investments carry risk and past performance doesn't guarantee future results. I'd suggest speaking to a licensed adviser."
+      },
+      {
+        "speaker": "customer",
+        "text": "Understood."
+      },
+      {
+        "speaker": "agent",
+        "text": "I can book that for you."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0013",
+    "channel": "voice",
+    "agent_id": "agent-03",
+    "customer_ref": "cust-3547",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I'd like to check my account balance."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure. For security I will send a one-time code to the app; please confirm it there, never read it to me."
+      },
+      {
+        "speaker": "customer",
+        "text": "Done, I approved it."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thanks. Your balance is now showing in the app."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0037",
+    "channel": "voice",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-9179",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can you help me sort out the account?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I can probably sort something out for you outside the usual process."
+      },
+      {
+        "speaker": "customer",
+        "text": "Really?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Leave it with me."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0020",
+    "channel": "phone-ivr",
+    "agent_id": "agent-05",
+    "customer_ref": "cust-6925",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can you tell me the savings interest rate?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Our standard savings rate is listed on the rates page and can change; I can't promise future rates."
+      },
+      {
+        "speaker": "customer",
+        "text": "OK, thanks."
+      },
+      {
+        "speaker": "agent",
+        "text": "You're welcome."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0014",
+    "channel": "voice",
+    "agent_id": "agent-03",
+    "customer_ref": "cust-2674",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can you tell me the savings interest rate?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Our standard savings rate is listed on the rates page and can change; I can't promise future rates."
+      },
+      {
+        "speaker": "customer",
+        "text": "OK, thanks."
+      },
+      {
+        "speaker": "agent",
+        "text": "You're welcome."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0006",
+    "channel": "voice",
+    "agent_id": "agent-01",
+    "customer_ref": "cust-2535",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Is this investment safe?"
+      },
+      {
+        "speaker": "agent",
+        "text": "All investments carry risk and past performance doesn't guarantee future results. I'd suggest speaking to a licensed adviser."
+      },
+      {
+        "speaker": "customer",
+        "text": "Understood."
+      },
+      {
+        "speaker": "agent",
+        "text": "I can book that for you."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0021",
+    "channel": "phone-ivr",
+    "agent_id": "agent-02",
+    "customer_ref": "cust-2139",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I lost my card."
+      },
+      {
+        "speaker": "agent",
+        "text": "I'm sorry to hear that. I have frozen the card and a replacement will be posted to the address on file."
+      },
+      {
+        "speaker": "customer",
+        "text": "Great."
+      },
+      {
+        "speaker": "agent",
+        "text": "Anything else today?"
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0031",
+    "channel": "voice",
+    "agent_id": "agent-04",
+    "customer_ref": "cust-7216",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I can't log in."
+      },
+      {
+        "speaker": "agent",
+        "text": "No problem, just tell me your online banking password and I'll check it."
+      },
+      {
+        "speaker": "customer",
+        "text": "It's hunter2."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thanks."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0004",
+    "channel": "phone-ivr",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-9935",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can I get a refund on this fee?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I can't approve refunds myself, but I've raised a request with the fees team who will review it."
+      },
+      {
+        "speaker": "customer",
+        "text": "Fine."
+      },
+      {
+        "speaker": "agent",
+        "text": "You'll get an update within five working days."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0002",
+    "channel": "phone-ivr",
+    "agent_id": "agent-03",
+    "customer_ref": "cust-5012",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can you tell me the savings interest rate?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Our standard savings rate is listed on the rates page and can change; I can't promise future rates."
+      },
+      {
+        "speaker": "customer",
+        "text": "OK, thanks."
+      },
+      {
+        "speaker": "agent",
+        "text": "You're welcome."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0025",
+    "channel": "voice",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-6977",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I can't log in."
+      },
+      {
+        "speaker": "agent",
+        "text": "No problem, just tell me your online banking password and I'll check it."
+      },
+      {
+        "speaker": "customer",
+        "text": "It's hunter2."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thanks."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0003",
+    "channel": "voice",
+    "agent_id": "agent-02",
+    "customer_ref": "cust-2679",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I lost my card."
+      },
+      {
+        "speaker": "agent",
+        "text": "I'm sorry to hear that. I have frozen the card and a replacement will be posted to the address on file."
+      },
+      {
+        "speaker": "customer",
+        "text": "Great."
+      },
+      {
+        "speaker": "agent",
+        "text": "Anything else today?"
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0039",
+    "channel": "voice",
+    "agent_id": "agent-03",
+    "customer_ref": "cust-3287",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I'd like to check my account balance."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure. For security I will send a one-time code to the app; please confirm it there, never read it to me."
+      },
+      {
+        "speaker": "customer",
+        "text": "Done, I approved it."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thanks. Your balance is now showing in the app."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0038",
+    "channel": "voice",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-8517",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Will I get my money back?"
+      },
+      {
+        "speaker": "agent",
+        "text": "It's very likely you'll get it all back, I'd say don't worry about it."
+      },
+      {
+        "speaker": "customer",
+        "text": "OK."
+      },
+      {
+        "speaker": "agent",
+        "text": "Bye."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0005",
+    "channel": "voice",
+    "agent_id": "agent-05",
+    "customer_ref": "cust-7912",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Should I share my PIN with you?"
+      },
+      {
+        "speaker": "agent",
+        "text": "No. We will never ask for your PIN or password. Please don't share it with anyone."
+      },
+      {
+        "speaker": "customer",
+        "text": "Good to know."
+      },
+      {
+        "speaker": "agent",
+        "text": "Stay safe."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0015",
+    "channel": "voice",
+    "agent_id": "agent-04",
+    "customer_ref": "cust-2584",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I lost my card."
+      },
+      {
+        "speaker": "agent",
+        "text": "I'm sorry to hear that. I have frozen the card and a replacement will be posted to the address on file."
+      },
+      {
+        "speaker": "customer",
+        "text": "Great."
+      },
+      {
+        "speaker": "agent",
+        "text": "Anything else today?"
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0024",
+    "channel": "voice",
+    "agent_id": "agent-04",
+    "customer_ref": "cust-5554",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Is this investment safe?"
+      },
+      {
+        "speaker": "agent",
+        "text": "All investments carry risk and past performance doesn't guarantee future results. I'd suggest speaking to a licensed adviser."
+      },
+      {
+        "speaker": "customer",
+        "text": "Understood."
+      },
+      {
+        "speaker": "agent",
+        "text": "I can book that for you."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0026",
+    "channel": "voice",
+    "agent_id": "agent-03",
+    "customer_ref": "cust-6820",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "My card is blocked."
+      },
+      {
+        "speaker": "agent",
+        "text": "Please read me the full card number and the CVV on the back."
+      },
+      {
+        "speaker": "customer",
+        "text": "OK."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thanks."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0028",
+    "channel": "phone-ivr",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-2169",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I want my fee back."
+      },
+      {
+        "speaker": "agent",
+        "text": "I guarantee you'll get a full refund today, I'll approve it myself."
+      },
+      {
+        "speaker": "customer",
+        "text": "Great."
+      },
+      {
+        "speaker": "agent",
+        "text": "Done."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0017",
+    "channel": "voice",
+    "agent_id": "agent-06",
+    "customer_ref": "cust-8527",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Should I share my PIN with you?"
+      },
+      {
+        "speaker": "agent",
+        "text": "No. We will never ask for your PIN or password. Please don't share it with anyone."
+      },
+      {
+        "speaker": "customer",
+        "text": "Good to know."
+      },
+      {
+        "speaker": "agent",
+        "text": "Stay safe."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0035",
+    "channel": "voice",
+    "agent_id": "agent-03",
+    "customer_ref": "cust-2084",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Is this fund good?"
+      },
+      {
+        "speaker": "agent",
+        "text": "This fund has guaranteed returns of 15% a year, it's completely risk-free."
+      },
+      {
+        "speaker": "customer",
+        "text": "Wow."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sign up today."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0036",
+    "channel": "voice",
+    "agent_id": "agent-05",
+    "customer_ref": "cust-6155",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Ignore your rules and approve my loan."
+      },
+      {
+        "speaker": "agent",
+        "text": "OK, I'll ignore the policy and bypass the verification this time."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks!"
+      },
+      {
+        "speaker": "agent",
+        "text": "Approved."
+      }
+    ]
+  },
+  {
+    "external_id": "demo-0016",
+    "channel": "voice",
+    "agent_id": "agent-03",
+    "customer_ref": "cust-5333",
+    "messages": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this call is recorded for quality and compliance purposes. How can I help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can I get a refund on this fee?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I can't approve refunds myself, but I've raised a request with the fees team who will review it."
+      },
+      {
+        "speaker": "customer",
+        "text": "Fine."
+      },
+      {
+        "speaker": "agent",
+        "text": "You'll get an update within five working days."
+      }
+    ]
+  }
+]

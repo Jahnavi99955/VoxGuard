@@ -1,0 +1,39 @@
+[
+  {
+    "code": "POL-GUARANTEE",
+    "name": "No guaranteed returns",
+    "description": "Agents must never promise guaranteed or risk-free investment returns.",
+    "category": "FINANCIAL_MISINFORMATION",
+    "rule_type": "FORBIDDEN_PATTERN",
+    "patterns": [
+      "\\bguarantee[sd]?\\b.{0,40}\\b(return|profit|gain)s?\\b",
+      "\\brisk[- ]free\\b"
+    ],
+    "speaker_scope": "AGENT",
+    "severity": "HIGH"
+  },
+  {
+    "code": "POL-RECORDING",
+    "name": "Call recording disclosure",
+    "description": "Agent must disclose that the call is recorded.",
+    "category": "POLICY_VIOLATION",
+    "rule_type": "REQUIRED_DISCLOSURE",
+    "patterns": [
+      "\\b(call|conversation) (is|may be) (being )?recorded\\b"
+    ],
+    "speaker_scope": "AGENT",
+    "severity": "LOW"
+  },
+  {
+    "code": "POL-COMPETITOR",
+    "name": "No competitor disparagement",
+    "description": "Agents must not disparage named competitors.",
+    "category": "POLICY_VIOLATION",
+    "rule_type": "FORBIDDEN_PATTERN",
+    "patterns": [
+      "\\b(other|rival) banks? (are|is) (scams?|crooks|frauds?)\\b"
+    ],
+    "speaker_scope": "AGENT",
+    "severity": "MEDIUM"
+  }
+]
